@@ -30,7 +30,7 @@
         ]
       },
       {
-        "type": "services-grid",
+        "type": "benefits-grid",
         "h2": "Transparent Facility Pricing",
         "ctaText": "Select Starter",
         "cardCount": 3,
@@ -112,7 +112,7 @@
         ]
       },
       {
-        "type": "section-3",
+        "type": "process",
         "h2": "Fast-Track Claims",
         "subHeadings": [
           "Fast-Track Claims",
@@ -139,7 +139,7 @@
         ]
       },
       {
-        "type": "section-6",
+        "type": "cta-band",
         "h2": "Ready to Secure Your Event?",
         "ctaText": "Start Your Quote",
         "subHeadings": [
@@ -177,7 +177,7 @@
         "imgCount": 1
       },
       {
-        "type": "section-1",
+        "type": "trust-bar",
         "h2": "Ready to secure your program?",
         "subHeadings": [
           "Ready to secure your program?"
@@ -214,7 +214,7 @@
         ]
       },
       {
-        "type": "section-5",
+        "type": "benefits-grid",
         "h2": "Expertise in the \"Stunt\" Industry",
         "imgCount": 1,
         "subHeadings": [
@@ -222,7 +222,7 @@
         ]
       },
       {
-        "type": "process",
+        "type": "testimonials",
         "h2": "Trusted by Champions",
         "cardCount": 3,
         "subHeadings": [
@@ -233,14 +233,14 @@
         ]
       },
       {
-        "type": "process",
+        "type": "faq",
         "h2": "Frequently Asked Questions",
         "subHeadings": [
           "Frequently Asked Questions"
         ]
       },
       {
-        "type": "section-8",
+        "type": "cta-band",
         "h2": "Ready to protect your program?",
         "ctaText": "Get Started",
         "subHeadings": [
@@ -304,7 +304,7 @@
         ]
       },
       {
-        "type": "process",
+        "type": "testimonials",
         "h2": "Trusted by Lone Star Legends",
         "cardCount": 3,
         "subHeadings": [
@@ -321,7 +321,7 @@
         ]
       },
       {
-        "type": "section-5",
+        "type": "faq",
         "h2": "Texas Cheer Questions",
         "subHeadings": [
           "Texas Cheer Questions"

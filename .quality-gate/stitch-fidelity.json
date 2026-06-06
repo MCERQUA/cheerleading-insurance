@@ -78,7 +78,7 @@
       "notes": [
         "loose match for type=services-grid: used <FAQJsonLd/>",
         "loose match for type=feature-grid: used <HowItWorks/>",
-        "loose match for type=services-grid: used <FAQ/>"
+        "loose match for type=benefits-grid: used <FAQ/>"
       ]
     },
     {
@@ -142,10 +142,10 @@
         "loose match for type=hero: used <HowItWorks/>",
         "loose match for type=feature-grid: used <FAQ/>",
         "loose match for type=feature-grid: used <StitchCTA/>",
-        "loose match for type=section-3: used <FAQAccordion/>",
+        "loose match for type=process: used <FAQAccordion/>",
         "NO match for type=feature-grid",
         "NO match for type=faq",
-        "NO match for type=section-6"
+        "NO match for type=cta-band"
       ]
     },
     {
@@ -211,14 +211,14 @@
       "score": 0.278,
       "notes": [
         "loose match for type=hero: used <HowItWorks/>",
-        "loose match for type=section-1: used <Testimonials/>",
+        "loose match for type=trust-bar: used <Testimonials/>",
         "loose match for type=feature-grid: used <FAQ/>",
         "loose match for type=feature-grid: used <StitchCTA/>",
         "loose match for type=process: used <FAQAccordion/>",
-        "NO match for type=section-5",
-        "NO match for type=process",
-        "NO match for type=process",
-        "NO match for type=section-8"
+        "NO match for type=benefits-grid",
+        "NO match for type=testimonials",
+        "NO match for type=faq",
+        "NO match for type=cta-band"
       ]
     },
     {
@@ -289,9 +289,9 @@
         "loose match for type=hero: used <Testimonials/>",
         "loose match for type=feature-grid: used <FAQ/>",
         "loose match for type=feature-grid: used <ContactForm/>",
-        "loose match for type=process: used <FAQAccordion/>",
+        "loose match for type=testimonials: used <FAQAccordion/>",
         "loose match for type=contact-form: used <HTMLFormElement/>",
-        "NO match for type=section-5"
+        "NO match for type=faq"
       ]
     }
   ]
