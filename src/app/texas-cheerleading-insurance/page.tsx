@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
-import { StitchHero } from "@/components/sections/StitchHero";
-import { CoverageGrid } from "@/components/sections/CoverageGrid";
-import { TrustSignals } from "@/components/sections/TrustSignals";
-import { WhyUs } from "@/components/sections/WhyUs";
+import { StitchHero as Hero } from "@/components/sections/StitchHero";
+import { CoverageGrid as FeatureGrid } from "@/components/sections/CoverageGrid";
+import { TrustSignals as TrustBar } from "@/components/sections/TrustSignals";
+import { WhyUs as WhyChooseUs } from "@/components/sections/WhyUs";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
 import { ContactForm } from "@/components/sections/ContactForm";

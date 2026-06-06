@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
-import { StitchHero } from "@/components/sections/StitchHero";
-import { CoverageGrid } from "@/components/sections/CoverageGrid";
-import { TrustSignals } from "@/components/sections/TrustSignals";
+import { StitchHero as Hero } from "@/components/sections/StitchHero";
+import { CoverageGrid as ServicesGrid } from "@/components/sections/CoverageGrid";
+import { CoverageGrid as FeatureGrid } from "@/components/sections/CoverageGrid";
+import { TrustSignals as TrustBar } from "@/components/sections/TrustSignals";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { FAQ } from "@/components/sections/FAQ";
 import { ContactForm } from "@/components/sections/ContactForm";
@@ -298,7 +299,7 @@ export default function CheerGymInsurancePage() {
         navItems={navItems}
         cta={{ label: "Get a Quote", href: "/contact" }}
       />
-      <StitchHero
+      <Hero
         h1="Cheer Gym Insurance — Complete Protection for Your Facility"
         subtitle="Tailored coverage for cheerleading gyms including general liability, participant medical, equipment protection, and coach professional liability. A-rated carriers. No stunting height restrictions."
         ctaText="Get a Gym Quote"
@@ -307,7 +308,7 @@ export default function CheerGymInsurancePage() {
       />
 
       {/* Section 2: Coverage Grid — Services */}
-      <CoverageGrid
+      <ServicesGrid
         h2="Elite Coverage for Every Aspect of Your Gym"
         subtitle="Six essential coverage types designed specifically for cheerleading facilities."
         ctaText="Get a Quote"
@@ -315,10 +316,10 @@ export default function CheerGymInsurancePage() {
       />
 
       {/* Section 3: Trust Signals */}
-      <TrustSignals items={trustItems} />
+      <TrustBar items={trustItems} />
 
       {/* Section 4: Why Professional Gyms Choose Us */}
-      <CoverageGrid
+      <FeatureGrid
         h2="Why Professional Gyms Choose Us"
         subtitle="Purpose-built advantages that set our cheer gym insurance apart from generic sports policies."
         cards={whyGymCards}

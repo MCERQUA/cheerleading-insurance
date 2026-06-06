@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
-import { StitchHero } from "@/components/sections/StitchHero";
-import { CoverageGrid } from "@/components/sections/CoverageGrid";
-import { TrustSignals } from "@/components/sections/TrustSignals";
+import { StitchHero as Hero } from "@/components/sections/StitchHero";
+import { CoverageGrid as FeatureGrid } from "@/components/sections/CoverageGrid";
+import { TrustSignals as TrustBar } from "@/components/sections/TrustSignals";
 import { HowItWorks } from "@/components/sections/HowItWorks";
-import { WhyUs } from "@/components/sections/WhyUs";
+import { WhyUs as WhyChooseUs } from "@/components/sections/WhyUs";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
 import { StitchCTA } from "@/components/sections/StitchCTA";
@@ -317,7 +317,7 @@ export default function HomePage() {
         navItems={navItems}
         cta={{ label: "Get a Quote", href: "/contact" }}
       />
-      <StitchHero
+      <Hero
         h1="Protect Your Squad — Cheerleading Insurance That Has Your Back"
         subtitle="Comprehensive insurance coverage for cheer gyms, teams, coaches, and athletes in all 50 states. A-rated carriers. Quotes in minutes."
         ctaText="Get a Free Quote"
@@ -329,7 +329,7 @@ export default function HomePage() {
       />
 
       {/* Section 2: Coverage Grid */}
-      <CoverageGrid
+      <FeatureGrid
         h2="Coverage Built for the Cheer Industry"
         subtitle="From all-star gyms to weekend competitions, we offer specialized insurance products for every corner of cheerleading."
         ctaText="Learn More"
@@ -337,13 +337,13 @@ export default function HomePage() {
       />
 
       {/* Section 3: Trust Signals */}
-      <TrustSignals />
+      <TrustBar />
 
       {/* Section 4: How It Works */}
       <HowItWorks h2="Get Protected in Three Simple Steps" />
 
       {/* Section 5: Why Us / Expertise */}
-      <WhyUs
+      <WhyChooseUs
         h2="Expertise in the Cheer Industry"
         description="With 21 years of experience through Contractors Choice Agency, we specialize exclusively in cheerleading and gymnastics insurance. Our team understands the unique risks of stunting, tumbling, and competitive cheer — and we build policies that cover them without gaps or exclusions."
         checks={[

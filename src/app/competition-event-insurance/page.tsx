@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { AlertTriangle, FileText, CheckCircle } from "lucide-react";
 import { Navbar } from "@/components/sections/Navbar";
-import { StitchHero } from "@/components/sections/StitchHero";
-import { CoverageGrid } from "@/components/sections/CoverageGrid";
-import { TrustSignals } from "@/components/sections/TrustSignals";
-import { HowItWorks } from "@/components/sections/HowItWorks";
+import { StitchHero as Hero } from "@/components/sections/StitchHero";
+import { CoverageGrid as FeatureGrid } from "@/components/sections/CoverageGrid";
+import { TrustSignals as TrustBar } from "@/components/sections/TrustSignals";
+import { HowItWorks as Steps } from "@/components/sections/HowItWorks";
 import { FAQ } from "@/components/sections/FAQ";
-import { StitchCTA } from "@/components/sections/StitchCTA";
+import { StitchCTA as CTABand } from "@/components/sections/StitchCTA";
 import { Footer } from "@/components/sections/Footer";
 
 export const metadata: Metadata = {
