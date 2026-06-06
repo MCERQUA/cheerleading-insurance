@@ -1,0 +1,1533 @@
+{
+    "version": "0.1.20260525",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "0.1230 sec.",
+    "cost": 0.0113,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+        {
+            "id": "06070013-1574-0399-0000-28068393d627",
+            "status_code": 20000,
+            "status_message": "Ok.",
+            "time": "0.0624 sec.",
+            "cost": 0.0113,
+            "result_count": 1,
+            "path": [
+                "v3",
+                "dataforseo_labs",
+                "google",
+                "keyword_suggestions",
+                "live"
+            ],
+            "data": {
+                "api": "dataforseo_labs",
+                "function": "keyword_suggestions",
+                "se_type": "google",
+                "keyword": "cheerleading insurance",
+                "location_name": "United States",
+                "language_name": "English",
+                "limit": 100
+            },
+            "result": [
+                {
+                    "se_type": "google",
+                    "seed_keyword": "cheerleading insurance",
+                    "seed_keyword_data": null,
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "total_count": 13,
+                    "items_count": 13,
+                    "offset": 0,
+                    "offset_token": "eyJDdXJyZW50T2Zmc2V0IjoxMywiUmVxdWVzdERhdGEiOnsia2V5d29yZCI6ImNoZWVybGVhZGluZyBpbnN1cmFuY2UiLCJpbmNsdWRlX3NlZWRfa2V5d29yZCI6ZmFsc2UsImZ1bGxfbWF0Y2giOmZhbHNlLCJsb2FkX3NlcnBfaW5mbyI6ZmFsc2UsInNlYXJjaF9hZnRlcl90b2tlbiI6bnVsbCwiaWdub3JlX3N5bm9ueW1zIjpmYWxzZSwibGFuZ3VhZ2UiOiJlbiIsInNlYXJjaF9lbmdpbmUiOiJnb29nbGUiLCJsb2NhdGlvbiI6Mjg0MCwidXNlX25ld19jYXRlZ29yaWVzIjp0cnVlLCJvcmRlcl9ieSI6eyJvcmRlcl9maWVsZCI6ImtleXdvcmRfaW5mby5zZWFyY2hfdm9sdW1lIiwib3JkZXJfdHlwZSI6IkRlc2MiLCJuZXh0IjpudWxsfSwibGltaXQiOjEwMCwib2Zmc2V0IjowLCJhaWQiOjE1NzQ0MiwidXNlX2NhY2hlIjp0cnVlLCJ0YXNrX2lkIjoiMDYwNzAwMTMtMTU3NC0wMzk5LTAwMDAtMjgwNjgzOTNkNjI3IiwiZmxhZ3MiOm51bGx9LCJSYXdRdWVyeSI6bnVsbCwiSWQiOiI2ZDg0OWQ2Ny03YmExLTRjOWItYTcwOC0wZjk0YzFhZDRjMDEiLCJTZWFyY2hBZnRlckRhdGEiOlswLCI2ZDZhZTVkOC0xZDJlLTFjZjktM2FhNC0wY2Q1ODRhYzI5YmUiXSwiRXhlY3V0b3IiOi05MTg0NDA1OTQwNDQ0NTE3NjMzfQ==",
+                    "items": [
+                        {
+                            "se_type": "google",
+                            "keyword": "cheerleading insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-25 12:26:51 +00:00",
+                                "competition": 0.69,
+                                "competition_level": "HIGH",
+                                "cpc": 12.64,
+                                "search_volume": 30,
+                                "low_top_of_page_bid": 4.41,
+                                "high_top_of_page_bid": 13.2,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 30
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 50,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": "text_processing",
+                                "keyword_difficulty": 0,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 2
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": {
+                                "se_type": "google",
+                                "backlinks": 0.1,
+                                "dofollow": 0.1,
+                                "referring_pages": 0.1,
+                                "referring_domains": 0.1,
+                                "referring_main_domains": 0.1,
+                                "rank": 4.3,
+                                "main_domain_rank": 280.6,
+                                "last_updated_time": "2026-02-26 05:28:42 +00:00"
+                            },
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": null,
+                                "last_updated_time": "2026-04-30 05:11:32 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "insurance for cheerleading",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-24 00:37:53 +00:00",
+                                "competition": 0.69,
+                                "competition_level": "HIGH",
+                                "cpc": 12.64,
+                                "search_volume": 30,
+                                "low_top_of_page_bid": 4.41,
+                                "high_top_of_page_bid": 13.2,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 30
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 50,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": "cheerleading insurance",
+                                "synonym_clustering_algorithm": "text_processing",
+                                "keyword_difficulty": 0,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 3
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": {
+                                "se_type": "google",
+                                "backlinks": 1.2,
+                                "dofollow": 0.1,
+                                "referring_pages": 1.2,
+                                "referring_domains": 1.1,
+                                "referring_main_domains": 1.1,
+                                "rank": 11,
+                                "main_domain_rank": 239.1,
+                                "last_updated_time": "2024-09-18 14:23:46 +00:00"
+                            },
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": [
+                                    "informational"
+                                ],
+                                "last_updated_time": "2026-04-28 02:39:08 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "cheerleading coach insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-22 02:04:35 +00:00",
+                                "competition": null,
+                                "competition_level": null,
+                                "cpc": null,
+                                "search_volume": 20,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 50
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 30
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": -100,
+                                    "quarterly": 0,
+                                    "yearly": -100
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": null,
+                                "keyword_difficulty": 0,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 3
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": {
+                                "se_type": "google",
+                                "backlinks": 423.8,
+                                "dofollow": 423.6,
+                                "referring_pages": 423.6,
+                                "referring_domains": 3.5,
+                                "referring_main_domains": 2.9,
+                                "rank": 35.8,
+                                "main_domain_rank": 285,
+                                "last_updated_time": "2025-12-24 14:28:22 +00:00"
+                            },
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": [
+                                    "informational"
+                                ],
+                                "last_updated_time": "2026-04-27 07:15:54 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "cheerleading gym insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-25 07:12:52 +00:00",
+                                "competition": 0.49,
+                                "competition_level": "MEDIUM",
+                                "cpc": 22.23,
+                                "search_volume": 20,
+                                "low_top_of_page_bid": 6.79,
+                                "high_top_of_page_bid": 23.77,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 30
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 20
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": -33,
+                                    "quarterly": 0,
+                                    "yearly": -71
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": "text_processing",
+                                "keyword_difficulty": 0,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 3
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": {
+                                "se_type": "google",
+                                "backlinks": 0.3,
+                                "dofollow": 0,
+                                "referring_pages": 0.3,
+                                "referring_domains": 0.3,
+                                "referring_main_domains": 0.3,
+                                "rank": 11,
+                                "main_domain_rank": 267.4,
+                                "last_updated_time": "2025-04-25 00:29:26 +00:00"
+                            },
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": [
+                                    "informational"
+                                ],
+                                "last_updated_time": "2026-04-26 06:05:54 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "insurance for cheerleading gyms",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-25 05:43:33 +00:00",
+                                "competition": 0.75,
+                                "competition_level": "HIGH",
+                                "cpc": 19.51,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": 3.98,
+                                "high_top_of_page_bid": 19.87,
+                                "categories": [
+                                    10012,
+                                    10102,
+                                    10303,
+                                    11366
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 10
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": "cheerleading gym insurance",
+                                "synonym_clustering_algorithm": "text_processing",
+                                "keyword_difficulty": 0,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 4
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": {
+                                "se_type": "google",
+                                "backlinks": 1.1,
+                                "dofollow": 0.1,
+                                "referring_pages": 1.1,
+                                "referring_domains": 0.9,
+                                "referring_main_domains": 0.9,
+                                "rank": 11,
+                                "main_domain_rank": 271.1,
+                                "last_updated_time": "2025-01-04 18:53:32 +00:00"
+                            },
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "informational",
+                                "foreign_intent": [
+                                    "commercial"
+                                ],
+                                "last_updated_time": "2026-04-28 07:23:43 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "cheerleading travel insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-24 14:32:37 +00:00",
+                                "competition": 0.86,
+                                "competition_level": "HIGH",
+                                "cpc": 2.91,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10012,
+                                    10102,
+                                    10546
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 0
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": null,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": "text_processing",
+                                "keyword_difficulty": null,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 3
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": null,
+                                "last_updated_time": "2026-04-26 05:58:16 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "cross insurance center cheerleading competition",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-19 18:47:26 +00:00",
+                                "competition": null,
+                                "competition_level": null,
+                                "cpc": null,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 0
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": null,
+                                "keyword_difficulty": null,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 5
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "informational",
+                                "foreign_intent": [
+                                    "navigational"
+                                ],
+                                "last_updated_time": "2026-04-29 05:19:27 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "how much does cheerleading insurance cost",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-23 08:40:17 +00:00",
+                                "competition": 0.26,
+                                "competition_level": "LOW",
+                                "cpc": 10.51,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 20
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 10
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": -50
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": null,
+                                "keyword_difficulty": 11,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 6
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": {
+                                "se_type": "google",
+                                "backlinks": 5.8,
+                                "dofollow": 2.2,
+                                "referring_pages": 5.4,
+                                "referring_domains": 3,
+                                "referring_main_domains": 3,
+                                "rank": 25.200000762939453,
+                                "main_domain_rank": 332.2,
+                                "last_updated_time": "2022-08-19 15:53:23 +00:00"
+                            },
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "informational",
+                                "foreign_intent": null,
+                                "last_updated_time": "2026-04-28 00:49:31 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "youth cheerleading insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-21 18:52:00 +00:00",
+                                "competition": 0,
+                                "competition_level": "LOW",
+                                "cpc": null,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 10
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": null,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": null,
+                                "keyword_difficulty": 42,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 3
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": [
+                                    "informational"
+                                ],
+                                "last_updated_time": "2026-04-30 03:45:22 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "travel insurance for cheerleading",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-22 04:29:23 +00:00",
+                                "competition": null,
+                                "competition_level": null,
+                                "cpc": null,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10012,
+                                    10102,
+                                    10546
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 10
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": "cheerleading travel insurance",
+                                "synonym_clustering_algorithm": "text_processing",
+                                "keyword_difficulty": null,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 4
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": [
+                                    "informational"
+                                ],
+                                "last_updated_time": "2026-04-29 22:18:32 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "all star cheerleading insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-25 06:58:58 +00:00",
+                                "competition": 0.6,
+                                "competition_level": "MEDIUM",
+                                "cpc": 12.22,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": 3.15,
+                                "high_top_of_page_bid": 14.01,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 10
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": "all star cheer insurance",
+                                "synonym_clustering_algorithm": "keyword_metrics",
+                                "keyword_difficulty": null,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 4
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "commercial",
+                                "foreign_intent": [
+                                    "informational"
+                                ],
+                                "last_updated_time": "2026-04-25 03:24:47 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "how much is cheerleading insurance",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-23 03:16:49 +00:00",
+                                "competition": null,
+                                "competition_level": null,
+                                "cpc": null,
+                                "search_volume": 10,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10014,
+                                    13605,
+                                    13839
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 10
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 10
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": 0
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": null,
+                                "keyword_difficulty": null,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 5
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "informational",
+                                "foreign_intent": null,
+                                "last_updated_time": "2026-04-27 23:39:25 +00:00"
+                            }
+                        },
+                        {
+                            "se_type": "google",
+                            "keyword": "cheerleading insurance companies",
+                            "location_code": 2840,
+                            "language_code": "en",
+                            "keyword_info": {
+                                "se_type": "google",
+                                "last_updated_time": "2026-05-25 15:43:26 +00:00",
+                                "competition": null,
+                                "competition_level": null,
+                                "cpc": null,
+                                "search_volume": 0,
+                                "low_top_of_page_bid": null,
+                                "high_top_of_page_bid": null,
+                                "categories": [
+                                    10012,
+                                    10102,
+                                    10539
+                                ],
+                                "monthly_searches": [
+                                    {
+                                        "year": 2026,
+                                        "month": 4,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 3,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 2,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2026,
+                                        "month": 1,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 12,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 11,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 10,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 9,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 8,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 7,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 6,
+                                        "search_volume": 0
+                                    },
+                                    {
+                                        "year": 2025,
+                                        "month": 5,
+                                        "search_volume": 0
+                                    }
+                                ],
+                                "search_volume_trend": {
+                                    "monthly": 0,
+                                    "quarterly": 0,
+                                    "yearly": -100
+                                }
+                            },
+                            "keyword_info_normalized_with_bing": null,
+                            "keyword_info_normalized_with_clickstream": null,
+                            "clickstream_keyword_info": null,
+                            "keyword_properties": {
+                                "se_type": "google",
+                                "core_keyword": null,
+                                "synonym_clustering_algorithm": null,
+                                "keyword_difficulty": null,
+                                "detected_language": "en",
+                                "is_another_language": false,
+                                "words_count": 3
+                            },
+                            "serp_info": null,
+                            "avg_backlinks_info": null,
+                            "search_intent_info": {
+                                "se_type": "google",
+                                "main_intent": "informational",
+                                "foreign_intent": [
+                                    "commercial"
+                                ],
+                                "last_updated_time": "2026-04-25 22:12:12 +00:00"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

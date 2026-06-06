@@ -1,0 +1,407 @@
+{
+  "total_cost": 0.06,
+  "competitors": {
+    "unknown": [
+      {
+        "keyword": "accident insurance for sports",
+        "search_volume": 90,
+        "cpc": 5.539999961853027,
+        "competition": 0.3400000035762787,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "basketball insurance",
+        "search_volume": 110,
+        "cpc": 9.649999618530273,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "basketball league insurance",
+        "search_volume": 40,
+        "cpc": 11.479999542236328,
+        "competition": 0.20999999344348907,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "basketball team insurance",
+        "search_volume": 50,
+        "cpc": 13.829999923706055,
+        "competition": 0.7799999713897705,
+        "competition_level": "HIGH",
+        "rank_group": 0
+      },
+      {
+        "keyword": "bouldering insurance",
+        "search_volume": 90,
+        "cpc": 4.559999942779541,
+        "competition": 0.20999999344348907,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "camp insurance cost",
+        "search_volume": 30,
+        "cpc": 14,
+        "competition": 0.46000000834465027,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "cheerleading insurance",
+        "search_volume": 30,
+        "cpc": 12.640000343322754,
+        "competition": 0.6899999976158142,
+        "competition_level": "HIGH",
+        "rank_group": 0
+      },
+      {
+        "keyword": "fishing tournament insurance",
+        "search_volume": 30,
+        "cpc": 7.03000020980835,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "hawk tackling technique",
+        "search_volume": 30,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "how much does sports insurance cost",
+        "search_volume": 30,
+        "cpc": 8.029999732971191,
+        "competition": 0.36000001430511475,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "insurance for basketball team",
+        "search_volume": 50,
+        "cpc": 13.829999923706055,
+        "competition": 0.7799999713897705,
+        "competition_level": "HIGH",
+        "rank_group": 0
+      },
+      {
+        "keyword": "insurance for travel softball team",
+        "search_volume": 50,
+        "cpc": 6.840000152587891,
+        "competition": 0.5,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "liability waiver for minors",
+        "search_volume": 30,
+        "cpc": 8.9399995803833,
+        "competition": 0.36000001430511475,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "minor waiver",
+        "search_volume": 40,
+        "cpc": 2.3600001335144043,
+        "competition": 0.07000000029802322,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "minor waiver form",
+        "search_volume": 50,
+        "cpc": 13.800000190734863,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "participant legal liability",
+        "search_volume": 20,
+        "cpc": null,
+        "competition": 0.09000000357627869,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "pickleball insurance",
+        "search_volume": 40,
+        "cpc": 14.920000076293945,
+        "competition": 0.550000011920929,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sadler insurance",
+        "search_volume": 880,
+        "cpc": 2.7300000190734863,
+        "competition": 0.4300000071525574,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sadler insurance company",
+        "search_volume": 880,
+        "cpc": 2.7300000190734863,
+        "competition": 0.4300000071525574,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sadler sports",
+        "search_volume": 110,
+        "cpc": 5.590000152587891,
+        "competition": 0.44999998807907104,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sadler sports and recreation insurance",
+        "search_volume": 210,
+        "cpc": 4.639999866485596,
+        "competition": 0.6399999856948853,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sadler sports insurance",
+        "search_volume": 720,
+        "cpc": 3.130000114440918,
+        "competition": 0.5899999737739563,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sadler sports insurance reviews",
+        "search_volume": 30,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "seahawk tackle",
+        "search_volume": 170,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "seahawks tackling",
+        "search_volume": 170,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "soccer insurance",
+        "search_volume": 40,
+        "cpc": 13.729999542236328,
+        "competition": 0.3100000023841858,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "soda insurance",
+        "search_volume": 30,
+        "cpc": 3.0299999713897705,
+        "competition": 0.05999999865889549,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "softball insurance",
+        "search_volume": 70,
+        "cpc": 6.679999828338623,
+        "competition": 0.6600000262260437,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sports league insurance",
+        "search_volume": 70,
+        "cpc": 12.630000114440918,
+        "competition": 0.75,
+        "competition_level": "HIGH",
+        "rank_group": 0
+      },
+      {
+        "keyword": "sports tournament insurance",
+        "search_volume": 30,
+        "cpc": 17.899999618530273,
+        "competition": 0.7200000286102295,
+        "competition_level": "HIGH",
+        "rank_group": 0
+      },
+      {
+        "keyword": "summer camp insurance cost",
+        "search_volume": 40,
+        "cpc": 12.069999694824219,
+        "competition": 0.5699999928474426,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "travel softball insurance",
+        "search_volume": 40,
+        "cpc": 4.929999828338623,
+        "competition": 0.5199999809265137,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "travel softball team insurance",
+        "search_volume": 50,
+        "cpc": 6.840000152587891,
+        "competition": 0.5,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "waiver form for minors",
+        "search_volume": 50,
+        "cpc": 13.800000190734863,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "youth football insurance cost",
+        "search_volume": 30,
+        "cpc": 6.760000228881836,
+        "competition": 0.6399999856948853,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "youth soccer insurance",
+        "search_volume": 20,
+        "cpc": 12.609999656677246,
+        "competition": 0.699999988079071,
+        "competition_level": "HIGH",
+        "rank_group": 0
+      },
+      {
+        "keyword": "youth sports insurance cost",
+        "search_volume": 110,
+        "cpc": 9.479999542236328,
+        "competition": 0.5899999737739563,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "15 passenger van insurance",
+        "search_volume": 30,
+        "cpc": 41.7599983215332,
+        "competition": 0.6399999856948853,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "15-passenger van insurance",
+        "search_volume": 30,
+        "cpc": 41.7599983215332,
+        "competition": 0.6399999856948853,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "athletic accident insurance",
+        "search_volume": 30,
+        "cpc": null,
+        "competition": 0.15000000596046448,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "athletic waiver form",
+        "search_volume": 30,
+        "cpc": 2.8399999141693115,
+        "competition": 0.3700000047683716,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "auctioneer insurance",
+        "search_volume": 20,
+        "cpc": 71.9800033569336,
+        "competition": 0.6100000143051147,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "competition insurance",
+        "search_volume": 110,
+        "cpc": 35.2400016784668,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "does accident insurance cover sports injuries",
+        "search_volume": 30,
+        "cpc": null,
+        "competition": 0.019999999552965164,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "football insurance",
+        "search_volume": 50,
+        "cpc": 5.889999866485596,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "football insurance for players",
+        "search_volume": 30,
+        "cpc": 2.6100001335144043,
+        "competition": 0.4300000071525574,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "free sports waiver template",
+        "search_volume": 30,
+        "cpc": 7.170000076293945,
+        "competition": 0.3700000047683716,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      },
+      {
+        "keyword": "general liability insurance for sports teams",
+        "search_volume": 40,
+        "cpc": 44.29999923706055,
+        "competition": 0.23999999463558197,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "hawk tackling drill",
+        "search_volume": 110,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 0
+      },
+      {
+        "keyword": "insurance football",
+        "search_volume": 50,
+        "cpc": 5.889999866485596,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 0
+      }
+    ]
+  }
+}

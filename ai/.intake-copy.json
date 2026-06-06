@@ -1,0 +1,184 @@
+{
+  "businessName": "Cheerleading Insurance",
+  "industry": "Cheerleading Insurance \u2014 Gyms, Teams, Coaches, Athletes, Competitions",
+  "description": "Comprehensive cheerleading insurance coverage for gyms, teams, coaches, and athletes in all 50 states.",
+  "about": "Cheerleading Insurance provides specialized coverage for the cheerleading and gymnastics industry through Contractors Choice Agency (founded 2005, NPN 8608479, licensed in all 50 states). We understand the unique risks cheer programs face \u2014 from stunting and tumbling liabilities to competition venue requirements. Our policies cover cheer gyms, all-star teams, school squads, competition producers, camps, clinics, individual coaches, and athletes. We work with A-rated carriers delivering $1M+ per occurrence general liability, participant accident medical, professional liability for coaches, and abuse/molestation coverage.",
+  "ownerName": "Josh Cotner",
+  "yearsInBusiness": "21",
+  "license": "NPN 8608479, Licensed in All 50 States, A-Rated Carrier",
+  "domain": "cheerinsurance.com",
+  "projectName": "cheerleading-insurance",
+  "siteType": "local-service",
+  "pages": [
+    "home",
+    "about",
+    "services",
+    "contact",
+    "blog",
+    "faq"
+  ],
+  "features": [
+    "state-selector",
+    "quote-form"
+  ],
+  "theme": "bold-athletic-energy",
+  "tone": "Bold, energetic, athletic, confident. Fun but trustworthy.",
+  "colors": {
+    "primary": "#4F46E5",
+    "secondary": "#0F172A",
+    "accent": "#F59E0B",
+    "bg": "#F8FAFC"
+  },
+  "style": {
+    "fontHeading": "system-ui, sans-serif",
+    "fontBody": "system-ui, sans-serif",
+    "fontWeight": "bold",
+    "fontStyle": "none",
+    "navRadius": "12",
+    "navShadow": "sm",
+    "navGlow": "none",
+    "navOpacity": 100,
+    "btnFill": "filled",
+    "btnRadius": "6",
+    "btnShadow": "none",
+    "btnGlow": "none",
+    "btnBorder": 0,
+    "cardRadius": "12",
+    "cardShadow": "sm",
+    "cardGlow": "none",
+    "cardInnerGlow": "none",
+    "cardBorder": 1,
+    "cardOpacity": 100,
+    "cardGlass": "none",
+    "pageWidth": "standard",
+    "spacing": "normal",
+    "animations": "subtle",
+    "glowColor": "",
+    "borderColor": ""
+  },
+  "designTemplate": {
+    "slug": "replicate",
+    "name": "Replicate",
+    "category": "ai-llm",
+    "description": "Run ML models via API. Clean white canvas, code-forward",
+    "previewUrl": "/design-md-api/api/design-md/replicate/preview.htm",
+    "previewDarkUrl": "/design-md-api/api/design-md/replicate/preview-dark.htm",
+    "designMd": "# Design System Inspired by Replicate\n\n## 1. Visual Theme & Atmosphere\n\nReplicate's interface is a developer playground crackling with creative energy \u2014 a bold, high-contrast design that feels more like a music festival poster than a typical API platform. The hero section explodes with a vibrant orange-red-magenta gradient that immediately signals \"this is where AI models come alive,\" while the body of the page grounds itself in a clean white canvas where code snippets and model galleries take center stage.\n\nThe design personality is defined by two extreme choices: **massive display typography** (up to 128px) using the custom rb-freigeist-neue face, and **exclusively pill-shaped geometry** (9999px radius on everything). The display font is thick, bold, and confident \u2014 its heavy weight at enormous sizes creates text that feels like it's shouting with joy rather than whispering authority. Combined with basier-square for body text (a clean geometric sans) and JetBrains Mono for code, the system serves developers who want power and playfulness in equal measure.\n\nWhat makes Replicate distinctive is its community-powered energy. The model gallery with AI-generated images, the dotted-underline links, the green status badges, and the \"Imagine what you can build\" closing manifesto all create a space that feels alive and participatory \u2014 not a corporate product page but a launchpad for creative developers.\n\n**Key Characteristics:**\n- Explosive orange-red-magenta gradient hero (#ea2804 brand anchor)\n- Massive display typography (128px) in heavy rb-freigeist-neue\n- Exclusively pill-shaped geometry: 9999px radius on EVERYTHING\n- High-contrast black (#202020) and white palette with red brand accent\n- Developer-community energy: model galleries, code examples, dotted-underline links\n- Green status badges (#2b9a66) for live/operational indicators\n- Bold/heavy font weights (600-700) creating maximum typographic impact\n- Playful closing manifesto: \"Imagine what you can build.\"\n\n## 2. Color Palette & Roles\n\n### Primary\n- **Replicate Dark** (`#202020`): The primary text color and dark surface \u2014 a near-black that's the anchor of all text and borders. Slightly warmer than pure #000.\n- **Replicate Red** (`#ea2804`): The core brand color \u2014 a vivid, saturated orange-red used in the hero gradient, accent borders, and high-signal moments.\n- **Secondary Red** (`#dd4425`): A slightly warmer variant for button borders and link hover states.\n\n### Secondary & Accent\n- **Status Green** (`#2b9a66`): Badge/pill background for \"running\" or operational status indicators.\n- **GitHub Dark** (`#24292e`): A blue-tinted dark used for code block backgrounds and developer contexts.\n\n### Surface & Background\n- **Pure White** (`#ffffff`): The primary page body background.\n- **Near White** (`#fcfcfc`): Button text on dark surfaces and the lightest content.\n- **Hero Gradient**: A dramatic orange \u2192 red \u2192 magenta \u2192 pink gradient for the hero section. Transitions from warm (#ea2804 family) through hot pink.\n\n### Neutrals & Text\n- **Medium Gray** (`#646464`): Secondary body text and de-emphasized content.\n- **Warm Gray** (`#4e4e4e`): Emphasized secondary text.\n- **Mid Silver** (`#8d8d8d`): Tertiary text, footnotes.\n- **Light Silver** (`#bbbbbb`): Dotted-underline link decoration color, muted metadata.\n- **Pure Black** (`#000000`): Maximum-emphasis borders and occasional text.\n\n### Gradient System\n- **Hero Blaze**: A dramatic multi-stop gradient flowing through orange (`#ea2804`) \u2192 red \u2192 magenta \u2192 hot pink. This gradient occupies the full hero section and is the most visually dominant element on the page.\n- **Dark Sections**: Deep dark (#202020) sections with white/near-white text provide contrast against the white body.\n\n## 3. Typography Rules\n\n### Font Family\n- **Display**: `rb-freigeist-neue`, with fallbacks: `ui-sans-serif, system-ui`\n- **Body / UI**: `basier-square`, with fallbacks: `ui-sans-serif, system-ui`\n- **Code**: `jetbrains-mono`, with fallbacks: `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New`\n\n### Hierarchy\n\n| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |\n|------|------|------|--------|-------------|----------------|-------|\n| Display Mega | rb-freigeist-neue | 128px (8rem) | 700 | 1.00 (tight) | normal | The maximum: closing manifesto |\n| Display / Hero | rb-freigeist-neue | 72px (4.5rem) | 700 | 1.00 (tight) | -1.8px | Hero section headline |\n| Section Heading | rb-freigeist-neue | 48px (3rem) | 400\u2013700 | 1.00 (tight) | normal | Feature section titles |\n| Sub-heading | rb-freigeist-neue | 30px (1.88rem) | 600 | 1.20 (tight) | normal | Card headings |\n| Sub-heading Sans | basier-square | 38.4px (2.4rem) | 400 | 0.83 (ultra-tight) | normal | Large body headings |\n| Feature Title | basier-square / rb-freigeist-neue | 18px (1.13rem) | 600 | 1.56 | normal | Small section titles, labels |\n| Body Large | basier-square | 20px (1.25rem) | 400 | 1.40 | normal | Intro paragraphs |\n| Body / Button | basier-square | 16\u201318px (1\u20131.13rem) | 400\u2013600 | 1.50\u20131.56 | normal | Standard text, buttons |\n| Caption | basier-square | 14px (0.88rem) | 400\u2013600 | 1.43 | -0.35px to normal | Metadata, descriptions |\n| Small / Tag | basier-square | 12px (0.75rem) | 400 | 1.33 | normal | Tags (lowercase transform) |\n| Code | jetbrains-mono | 14px (0.88rem) | 400 | 1.43 | normal | Code snippets, API examples |\n| Code Small | jetbrains-mono | 11px (0.69rem) | 400 | 1.50 | normal | Tiny code references |\n\n### Principles\n- **Heavy display, light body**: rb-freigeist-neue at 700 weight creates thundering headlines, while basier-square at 400 handles body text with quiet efficiency. The contrast is extreme and intentional.\n- **128px is a real size**: The closing manifesto \"Imagine what you can build.\" uses 128px \u2014 bigger than most mobile screens. This is the design equivalent of shouting from a rooftop.\n- **Negative tracking on hero**: -1.8px letter-spacing at 72px creates dense, impactful hero text.\n- **Lowercase tags**: 12px basier-square uses `text-transform: lowercase` \u2014 an unusual choice that creates a casual, developer-friendly vibe.\n- **Weight 600 as emphasis**: When basier-square needs emphasis, it uses 600 (semibold) \u2014 never bold (700), which is reserved for rb-freigeist-neue display text.\n\n## 4. Component Stylings\n\n### Buttons\n\n**Dark Solid**\n- Background: Replicate Dark (`#202020`)\n- Text: Near White (`#fcfcfc`)\n- Padding: 0px 4px (extremely compact)\n- Outline: Replicate Dark 4px solid\n- Radius: pill-shaped (implied by system)\n- Maximum emphasis \u2014 dark pill on light surface\n\n**White Outlined**\n- Background: Pure White (`#ffffff`)\n- Text: Replicate Dark (`#202020`)\n- Border: `1px solid #202020`\n- Radius: pill-shaped\n- Clean outlined pill for secondary actions\n\n**Transparent Glass**\n- Background: `rgba(255, 255, 255, 0.1)` (frosted glass)\n- Text: Replicate Dark (`#202020`)\n- Padding: 6px 56px 6px 28px (asymmetric \u2014 icon/search layout)\n- Border: transparent\n- Outline: Light Silver (`#bbbbbb`) 1px solid\n- Used for search/input-like buttons\n\n### Cards & Containers\n- Background: Pure White or subtle gray\n- Border: `1px solid #202020` for prominent containment\n- Radius: pill-shaped (9999px) for badges, labels, images\n- Shadow: minimal standard shadows\n- Model gallery: grid of AI-generated image thumbnails\n- Accent border: `1px solid #ea2804` for highlighted/featured items\n\n### Inputs & Forms\n- Background: `rgba(255, 255, 255, 0.1)` (frosted glass)\n- Text: Replicate Dark (`#202020`)\n- Border: transparent with outline\n- Padding: 6px 56px 6px 28px (search-bar style)\n\n### Navigation\n- Clean horizontal nav on white\n- Logo: Replicate wordmark in dark\n- Links: dark text with dotted underline on hover\n- CTA: Dark pill button\n- GitHub link and sign-in\n\n### Image Treatment\n- AI-generated model output images in a gallery grid\n- Pill-shaped image containers (9999px)\n- Full-width gradient hero section\n- Product screenshots with dark backgrounds\n\n### Distinctive Components\n\n**Model Gallery Grid**\n- Horizontal scrolling or grid of AI-generated images\n- Each image in a pill-shaped container\n- Model names and run counts displayed\n- The visual heart of the community platform\n\n**Dotted Underline Links**\n- Links use `text-decoration: underline dotted #bbbbbb`\n- A distinctive, developer-notebook aesthetic\n- Lighter and more casual than solid underlines\n\n**Status Badges**\n- Status Green (`#2b9a66`) background with white text\n- Pill-shaped (9999px)\n- 14px font size\n- Indicates model availability/operational status\n\n**Manifesto Section**\n- \"Imagine what you can build.\" at 128px\n- Dark background with white text\n- Images embedded between words\n- The emotional climax of the page\n\n## 5. Layout Principles\n\n### Spacing System\n- Base unit: 8px\n- Scale: 1px, 2px, 4px, 6px, 8px, 10px, 12px, 16px, 24px, 32px, 48px, 64px, 96px, 160px, 192px\n- Button padding: varies widely (0px 4px to 6px 56px)\n- Section vertical spacing: very generous (96\u2013192px)\n\n### Grid & Container\n- Fluid width with responsive constraints\n- Hero: full-width gradient with centered content\n- Model gallery: multi-column responsive grid\n- Feature sections: mixed layouts\n- Code examples: contained dark blocks\n\n### Whitespace Philosophy\n- **Bold and generous**: Massive spacing between sections (up to 192px) creates distinct zones.\n- **Dense within galleries**: Model images are tightly packed in the grid for browsable density.\n- **The gradient IS the whitespace**: The hero gradient section occupies significant vertical space as a colored void.\n\n### Border Radius Scale\n- **Pill (9999px)**: The ONLY radius in the system. Everything interactive, every image, every badge, every label, every container uses 9999px. This is the most extreme pill-radius commitment in any major tech brand.\n\n## 6. Depth & Elevation\n\n| Level | Treatment | Use |\n|-------|-----------|-----|\n| Flat (Level 0) | No shadow | White body, text blocks |\n| Bordered (Level 1) | `1px solid #202020` | Cards, buttons, containers |\n| Accent Border (Level 2) | `1px solid #ea2804` | Featured/highlighted items |\n| Gradient Hero (Level 3) | Full-width blaze gradient | Hero section, maximum visual impact |\n| Dark Section (Level 4) | Dark bg (#202020) with light text | Manifesto, footer, feature sections |\n\n**Shadow Philosophy**: Replicate relies on **borders and background color** for depth rather than shadows. The `1px solid #202020` border is the primary containment mechanism. The dramatic gradient hero and dark/light section alternation provide all the depth the design needs.\n\n## 7. Do's and Don'ts\n\n### Do\n- Use pill-shaped (9999px) radius on EVERYTHING \u2014 buttons, images, badges, containers\n- Use rb-freigeist-neue at weight 700 for display text \u2014 go big (72px+) or go home\n- Use the orange-red brand gradient for hero sections\n- Use Replicate Dark (#202020) as the primary dark \u2014 not pure black\n- Apply dotted underline decoration on text links (#bbbbbb)\n- Use Status Green (#2b9a66) for operational/success badges\n- Keep body text in basier-square at 400\u2013600 weight\n- Use JetBrains Mono for all code content\n- Create a \"manifesto\" section with 128px type for emotional impact\n\n### Don't\n- Don't use any border-radius other than 9999px \u2014 the pill system is absolute\n- Don't use the brand red (#ea2804) as a surface/background color \u2014 it's for gradients and accent borders\n- Don't reduce display text below 48px on desktop \u2014 the heavy display font needs size to breathe\n- Don't use light/thin font weights on rb-freigeist-neue \u2014 600\u2013700 is the range\n- Don't use solid underlines on links \u2014 dotted is the signature\n- Don't add drop shadows \u2014 depth comes from borders and background color\n- Don't use warm neutrals \u2014 the gray scale is purely neutral (#202020 \u2192 #bbbbbb)\n- Don't skip the code examples \u2014 they're primary content, not decoration\n- Don't make the hero gradient subtle \u2014 it should be BOLD and vibrant\n\n## 8. Responsive Behavior\n\n### Breakpoints\n*No explicit breakpoints detected \u2014 likely using fluid/container-query responsive system.*\n\n### Touch Targets\n- Pill buttons with generous padding\n- Gallery images as large touch targets\n- Navigation adequately spaced\n\n### Collapsing Strategy\n- **Hero text**: 128px \u2192 72px \u2192 48px progressive scaling\n- **Model gallery**: Grid reduces columns\n- **Navigation**: Collapses to hamburger\n- **Manifesto**: Scales down but maintains impact\n\n### Image Behavior\n- AI-generated images scale within pill containers\n- Gallery reflows to fewer columns on narrow screens\n- Hero gradient maintained at all sizes\n\n## 9. Agent Prompt Guide\n\n### Quick Color Reference\n- Primary Text: \"Replicate Dark (#202020)\"\n- Page Background: \"Pure White (#ffffff)\"\n- Brand Accent: \"Replicate Red (#ea2804)\"\n- Secondary Text: \"Medium Gray (#646464)\"\n- Muted/Decoration: \"Light Silver (#bbbbbb)\"\n- Status: \"Status Green (#2b9a66)\"\n- Dark Surface: \"Replicate Dark (#202020)\"\n\n### Example Component Prompts\n- \"Create a hero section with a vibrant orange-red-magenta gradient background. Headline at 72px rb-freigeist-neue weight 700, white text, -1.8px letter-spacing. Include a dark pill CTA button and a white outlined pill button.\"\n- \"Design a model card with pill-shaped (9999px) image container, model name at 16px basier-square weight 600, run count at 14px in Medium Gray. Border: 1px solid #202020.\"\n- \"Build a status badge: pill-shaped (9999px), Status Green (#2b9a66) background, white text at 14px basier-square.\"\n- \"Create a manifesto section on Replicate Dark (#202020) with 'Imagine what you can build.' at 128px rb-freigeist-neue weight 700, white text. Embed small AI-generated images between the words.\"\n- \"Design a code block: dark background (#24292e), JetBrains Mono at 14px, white text. Pill-shaped container.\"\n\n### Iteration Guide\n1. Everything is pill-shaped \u2014 never specify any other border-radius\n2. Display text is HEAVY \u2014 weight 700, sizes 48px+\n3. Links use dotted underline (#bbbbbb) \u2014 never solid\n4. The gradient hero is the visual anchor \u2014 make it bold\n5. Use basier-square for body, rb-freigeist-neue for display, JetBrains Mono for code\n",
+    "selectedAt": "2026-05-17T15:34:46.181Z"
+  },
+  "logo": "/uploads/stitch-logo-white.png",
+  "primaryKeywords": [
+    "cheerleading insurance",
+    "cheer gym insurance",
+    "cheerleading liability insurance",
+    "competition cheer insurance",
+    "cheer coach insurance",
+    "all star cheer insurance"
+  ],
+  "competitors": [],
+  "referenceSites": [],
+  "services": [
+    "Cheer Gym Insurance",
+    "Team & Squad Insurance",
+    "Competition & Event Insurance",
+    "Camp & Clinic Insurance",
+    "Coach Professional Liability",
+    "Athlete Accident Insurance",
+    "General Liability (CGL)",
+    "Participant Accident Medical",
+    "Abuse & Molestation Coverage"
+  ],
+  "targetMarkets": [
+    "All 50 US States",
+    "Washington DC"
+  ],
+  "topics": [
+    "Cheer gym insurance requirements",
+    "USASF insurance mandates",
+    "USA Cheer coverage requirements",
+    "Competition cheer insurance",
+    "Cheer coach liability insurance",
+    "State cheerleading insurance requirements",
+    "Cheerleading stunting liability",
+    "Youth sports insurance for cheer",
+    "Cheer gym risk management"
+  ],
+  "idealCustomer": "Cheer gym owners (all-star and recreational), high school and college cheer coaches, competition event producers, camp and clinic operators, individual coaches needing professional liability. Age 25-55, runs a cheer program, needs insurance to meet USA Cheer or USASF requirements or venue mandates.",
+  "geographicScope": "nationwide",
+  "sellingPoints": [
+    "Licensed in All 50 States",
+    "A-Rated Carriers",
+    "Quotes in Minutes",
+    "Specialized Cheer Coverage",
+    "USA Cheer & USASF Compliant",
+    "$1M+ Per Occurrence CGL",
+    "Abuse/Molestation Coverage Available",
+    "24/7 Claims Reporting"
+  ],
+  "urlStructure": "/{service}/{state}/",
+  "phone": "844-967-5247",
+  "email": "josh@contractorschoiceagency.com",
+  "address": "12220 E Riggs Rd, Chandler, AZ 85249",
+  "hours": "Mon-Fri 8am-6pm MST, Sat 9am-1pm, Sun Closed",
+  "gbpUrl": "",
+  "socials": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "linkedin": "https://linkedin.com/in/joshcotner",
+    "yelp": "",
+    "tiktok": "",
+    "twitter": "",
+    "nextdoor": ""
+  },
+  "notes": "Stitch design prompt available: stitch-cheer-prompt.html and stitch-cheer-prompt-v2.html in canvas pages. Color palette: Black #000000, Orange #FF690B (primary/buttons), Pink #EE0F88 (secondary/gradients), Purple #96359A (depth), Gold #FFC90B (highlights/ratings). Full state-by-state research in .agents/cheerleading-insurance-state-research.md with 50 individual state deep-dives. Logo images: logo-cheerinsurance variants in uploads.",
+  "stitchInstructions": "## Stitch Instructions\n\nGet the images and code for the following Stitch project's screens (made by danielle, 2026-06-04).\nNOTE: project lives in danielle's Stitch account \u2014 pull screens via the stitchai.co export API, NOT the Stitch MCP get_screen:\n  https://api.stitchai.co/api/projects/17411619042336374822/screens/<SCREEN_ID>  (Accept: application/json)\nGoogle project URL: https://stitch.withgoogle.com/projects/17411619042336374822\n\n## Project\nTitle: Cheerleading Insurance\nID: 17411619042336374822\n\n## Screens:\n1. [hero image] cheerleaders performing a spectacular stunt, magenta/orange stage lights, dark bg\n    ID: 2759e466be52467db54ded3370aad284\n2. [logo] logo white Smaller.png\n    ID: 18270914844766782608\n3. Cheerleading Insurance Homepage\n    ID: 3ed7d542703347f88286dfd4a0105b03\n4. Design System\n    ID: asset-stub-assets-002d0994c3a6435382491963d5d93939-1780592714742\n5. [hero image] modern cheer gym interior, magenta/orange accents\n    ID: 73d41f83579c4ee0868e85c009680b12\n6. Cheer Gym Insurance Detail Page\n    ID: b82412fca3904d4a9d145304b74c69d4\n7. [hero image] Texas HS cheer squad, stadium Friday-night lights\n    ID: a3eae72a1e2344089bf09929888ea463\n8. Texas Cheerleading Insurance Landing Page\n    ID: ac3cefa5b74d457c8eb413b2c41235fe\n9. [hero image] cheerleading action, dark high-contrast\n    ID: 7dcadbbf339241508ebe21bea796d73c\n10. Competition & Event Insurance Page\n    ID: 5b6045693c33472a82b167522445a955\n",
+  "stitchProjectTitle": "Cheerleading Insurance",
+  "stitchScreens": [
+    {
+      "name": "[hero image] cheerleaders performing a spectacular stunt, magenta/orange stage lights, dark bg",
+      "id": "2759e466be52467db54ded3370aad284"
+    },
+    {
+      "name": "[logo] logo white Smaller.png",
+      "id": "18270914844766782608"
+    },
+    {
+      "name": "Cheerleading Insurance Homepage",
+      "id": "3ed7d542703347f88286dfd4a0105b03"
+    },
+    {
+      "name": "Design System",
+      "id": "asset-stub-assets-002d0994c3a6435382491963d5d93939-1780592714742"
+    },
+    {
+      "name": "[hero image] modern cheer gym interior, magenta/orange accents",
+      "id": "73d41f83579c4ee0868e85c009680b12"
+    },
+    {
+      "name": "Cheer Gym Insurance Detail Page",
+      "id": "b82412fca3904d4a9d145304b74c69d4"
+    },
+    {
+      "name": "[hero image] Texas HS cheer squad, stadium Friday-night lights",
+      "id": "a3eae72a1e2344089bf09929888ea463"
+    },
+    {
+      "name": "Texas Cheerleading Insurance Landing Page",
+      "id": "ac3cefa5b74d457c8eb413b2c41235fe"
+    },
+    {
+      "name": "[hero image] cheerleading action, dark high-contrast",
+      "id": "7dcadbbf339241508ebe21bea796d73c"
+    },
+    {
+      "name": "Competition & Event Insurance Page",
+      "id": "5b6045693c33472a82b167522445a955"
+    }
+  ],
+  "stitchProjectId": "17411619042336374822",
+  "heroImage": "/uploads/stitch-hero-cheer.jpg",
+  "teamImage": "",
+  "gallery": [],
+  "createdAt": "2026-06-06T21:08:45.502Z"
+}

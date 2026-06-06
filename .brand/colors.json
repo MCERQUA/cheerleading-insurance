@@ -1,0 +1,20 @@
+{
+  "primary": "#EB027B",
+  "primaryHsl": "329 98% 46%",
+  "accent": "#F76104",
+  "accentHsl": "23 97% 49%",
+  "neutral": "#64748B",
+  "neutralHsl": "215 19% 35%",
+  "dominantHues": [
+    23,
+    294,
+    318,
+    324,
+    329
+  ],
+  "isMonochrome": false,
+  "warnings": [
+    "rejected purple/indigo color from logo palette (hue 240-290)"
+  ],
+  "_source": "extract-logo-colors.sh (ImageMagick histogram, 16-color quantization)"
+}
