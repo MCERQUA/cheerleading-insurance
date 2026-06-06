@@ -2,41 +2,42 @@ import type { Metadata } from "next";
 import { headingFont, bodyFont } from "@/lib/fonts";
 import { SmoothScroll } from "@/components/animations/SmoothScroll";
 import "./globals.css";
-import { Geist } from "next/font/google";
-import { cn } from "@/lib/utils";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
-
-
-// UPDATE: Replace with client's business info
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.example.com"),
+  metadataBase: new URL("https://cheerinsurance.com"),
   title: {
-    default: "Business Name — What They Do",
-    template: "%s | Business Name",
+    default: "Cheerleading Insurance — Protect Your Squad",
+    template: "%s | Cheerleading Insurance",
   },
-  description: "Compelling 150-160 char description with primary keyword.",
+  description:
+    "Comprehensive cheerleading insurance coverage for gyms, teams, coaches, and athletes. Licensed in all 50 states. A-rated carriers. Get a free quote today.",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.example.com",
-    siteName: "Business Name",
-    title: "Business Name — What They Do",
-    description: "Compelling description for social sharing.",
+    url: "https://cheerinsurance.com",
+    siteName: "Cheerleading Insurance",
+    title: "Cheerleading Insurance — Protect Your Squad",
+    description:
+      "Comprehensive cheerleading insurance coverage for gyms, teams, coaches, and athletes in all 50 states.",
     images: [
       {
         url: "/og/default.png",
         width: 1200,
         height: 630,
-        alt: "Business Name",
+        alt: "Cheerleading Insurance",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Business Name — What They Do",
-    description: "Compelling description for social sharing.",
+    title: "Cheerleading Insurance — Protect Your Squad",
+    description:
+      "Comprehensive cheerleading insurance coverage for gyms, teams, coaches, and athletes.",
     images: ["/og/default.png"],
+  },
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
   robots: {
     index: true,
@@ -44,14 +45,68 @@ export const metadata: Metadata = {
   },
 };
 
+function LocalBusinessJsonLd() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "InsuranceAgency",
+    name: "Cheerleading Insurance",
+    alternateName: "Contractors Choice Agency",
+    url: "https://cheerinsurance.com",
+    telephone: "844-967-5247",
+    email: "josh@contractorschoiceagency.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "12220 E Riggs Rd",
+      addressLocality: "Chandler",
+      addressRegion: "AZ",
+      postalCode: "85249",
+      addressCountry: "US",
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+        ],
+        opens: "08:00",
+        closes: "18:00",
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: "Saturday",
+        opens: "09:00",
+        closes: "13:00",
+      },
+    ],
+    areaServed: {
+      "@type": "Country",
+      name: "United States",
+    },
+    priceRange: "$$",
+    image: "/og/default.png",
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
+  );
+}
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={cn(headingFont.variable, bodyFont.variable, "font-sans", geist.variable)}>
+    <html lang="en" className={`${headingFont.variable} ${bodyFont.variable} font-sans`}>
       <body className="antialiased">
+        <LocalBusinessJsonLd />
         <SmoothScroll>
           {children}
         </SmoothScroll>
