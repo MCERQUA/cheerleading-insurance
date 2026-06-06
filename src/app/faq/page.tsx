@@ -144,8 +144,8 @@ export default function FAQPage() {
         subtitle="Our cheerleading insurance specialists are ready to help. Fill out the form or call us directly — we respond to all inquiries within one business day."
         fields={[
           { name: "name", label: "Name", type: "text", required: true, placeholder: "Your full name" },
-          { name: "email", label: "Email", type: "email", required: true, placeholder: "you@example.com" },
-          { name: "phone", label: "Phone", type: "tel", required: false, placeholder: "(555) 000-0000" },
+          { name: "email", label: "Email", type: "email", required: true, placeholder: "your@email.com" },
+          { name: "phone", label: "Phone", type: "tel", required: false, placeholder: "(844) 967-5247" },
           { name: "program", label: "Program Type", type: "text", required: false, placeholder: "e.g. All-star gym, school squad, event producer" },
           { name: "message", label: "Your Question", type: "textarea", required: true, placeholder: "Tell us what you need help with..." },
         ]}
