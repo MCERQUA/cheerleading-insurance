@@ -1,0 +1,90 @@
+{
+  "projectName": "cheerleading-insurance",
+  "businessName": "Cheerleading Insurance",
+  "domain": "cheerinsurance.com",
+  "tier1": "stitch",
+  "pages": [
+    {
+      "slug": "home",
+      "route": "/",
+      "stitch_source_screen_id": "3ed7d542703347f88286dfd4a0105b03",
+      "stitch_html": ".stitch-pages/home.html",
+      "role": "literal",
+      "expected_section_count": 9,
+      "primary_keyword": "cheerleading insurance",
+      "secondary_keywords": []
+    },
+    {
+      "slug": "about",
+      "route": "/about",
+      "stitch_source_screen_id": null,
+      "stitch_html": ".stitch-pages/home.html",
+      "role": "cloned-from",
+      "cloned_from": "home",
+      "expected_section_count": 9,
+      "primary_keyword": "cheerleading insurance",
+      "secondary_keywords": [],
+      "_note": "No Stitch screen supplied for 'about'. Cloning structure from 'home.html' to preserve style continuity. Copy will be adapted from research + intake."
+    },
+    {
+      "slug": "services",
+      "route": "/services",
+      "stitch_source_screen_id": null,
+      "stitch_html": ".stitch-pages/home.html",
+      "role": "cloned-from",
+      "cloned_from": "home",
+      "expected_section_count": 9,
+      "primary_keyword": "cheerleading insurance",
+      "secondary_keywords": [],
+      "_note": "No Stitch screen supplied for 'services'. Cloning structure from 'home.html' to preserve style continuity. Copy will be adapted from research + intake."
+    },
+    {
+      "slug": "contact",
+      "route": "/contact",
+      "stitch_source_screen_id": null,
+      "stitch_html": ".stitch-pages/home.html",
+      "role": "cloned-from",
+      "cloned_from": "home",
+      "expected_section_count": 9,
+      "primary_keyword": "0.00",
+      "secondary_keywords": [],
+      "_note": "No Stitch screen supplied for 'contact'. Cloning structure from 'home.html' to preserve style continuity. Copy will be adapted from research + intake."
+    },
+    {
+      "slug": "blog",
+      "route": "/blog",
+      "stitch_source_screen_id": null,
+      "stitch_html": ".stitch-pages/home.html",
+      "role": "cloned-from",
+      "cloned_from": "home",
+      "expected_section_count": 9,
+      "primary_keyword": "cheerleading insurance",
+      "secondary_keywords": [],
+      "_note": "No Stitch screen supplied for 'blog'. Cloning structure from 'home.html' to preserve style continuity. Copy will be adapted from research + intake."
+    },
+    {
+      "slug": "faq",
+      "route": "/faq",
+      "stitch_source_screen_id": null,
+      "stitch_html": ".stitch-pages/home.html",
+      "role": "cloned-from",
+      "cloned_from": "home",
+      "expected_section_count": 9,
+      "primary_keyword": "cheerleading insurance",
+      "secondary_keywords": [],
+      "_note": "No Stitch screen supplied for 'faq'. Cloning structure from 'home.html' to preserve style continuity. Copy will be adapted from research + intake."
+    }
+  ],
+  "infraPages": [
+    "privacy",
+    "terms"
+  ],
+  "warnings": [
+    "Page 'about' cloned from 'home' (no exact Stitch supplied)",
+    "Page 'services' cloned from 'home' (no exact Stitch supplied)",
+    "Page 'contact' cloned from 'home' (no exact Stitch supplied)",
+    "Page 'blog' cloned from 'home' (no exact Stitch supplied)",
+    "Page 'faq' cloned from 'home' (no exact Stitch supplied)"
+  ],
+  "haltWarnings": []
+}
