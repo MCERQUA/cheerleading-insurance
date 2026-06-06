@@ -65,8 +65,8 @@ function FAQAccordion({ item, isOpen, onToggle }: { item: FAQItem; isOpen: boole
 
 export function FAQ({
   eyebrow = "Common Questions",
-  title = "REPLACE: Frequently Asked Questions",
-  subtitle = "REPLACE: Subtitle describing what questions are answered here.",
+  title = "Frequently Asked Questions",
+  subtitle = "Everything you need to know about cheerleading insurance coverage.",
   faqs = defaultFAQs,
 }: FAQProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);

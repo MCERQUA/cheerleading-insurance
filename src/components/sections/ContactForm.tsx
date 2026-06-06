@@ -30,12 +30,12 @@ const DEFAULT_FIELDS: ContactField[] = [
 
 const DEFAULTS = {
   title: "Let\u2019s Talk About",
-  titleAccent: " Your Project",
+  titleAccent: " Your Coverage",
   subtitle:
     "Fill out the form and we\u2019ll get back to you within 24 hours. Or reach out directly \u2014 we\u2019re always happy to chat.",
-  email: "hello@example.com",
-  phone: "(555) 000-0000",
-  address: "123 Main Street, City, ST 00000",
+  email: "josh@contractorschoiceagency.com",
+  phone: "844-967-5247",
+  address: "12220 E Riggs Rd, Chandler, AZ 85249",
 };
 
 export function ContactForm(props: ContactFormProps) {
