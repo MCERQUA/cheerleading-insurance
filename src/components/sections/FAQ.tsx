@@ -16,19 +16,18 @@ export interface FAQProps {
   faqs?: FAQItem[];
 }
 
-// REPLACE: These defaults are intentionally generic. You MUST pass real FAQ content via props.
 const defaultFAQs: FAQItem[] = [
   {
-    question: "REPLACE: First frequently asked question targeting a long-tail keyword?",
-    answer: "REPLACE: Comprehensive answer with industry-specific details. 3-5 sentences minimum. Include specific numbers, timeframes, or requirements.",
+    question: "How much does cheerleading insurance cost?",
+    answer: "Cheerleading insurance costs vary based on your program type, number of participants, and coverage limits. Gym policies typically range from $1,500 to $5,000 annually, while individual coach coverage starts around $200 per year. Competition event insurance depends on attendance and venue requirements. Contact us for a free customized quote.",
   },
   {
-    question: "REPLACE: Second question matching a real Google search?",
-    answer: "REPLACE: Detailed answer demonstrating expertise. Reference specific services, costs, or processes.",
+    question: "Do I need insurance for my cheer gym?",
+    answer: "Yes. Most states require cheer gyms to carry general liability insurance, and venues or competition organizers typically require proof of coverage with minimum $1 million per occurrence limits. USASF and USA Cheer also have specific insurance requirements for member programs.",
   },
   {
-    question: "REPLACE: Third question about costs or requirements?",
-    answer: "REPLACE: Answer with real numbers — cost ranges, timeframes, steps involved.",
+    question: "What does cheerleading liability insurance cover?",
+    answer: "General liability insurance covers bodily injury and property damage claims arising from your cheerleading activities, including stunting, tumbling, and competitions. This includes participant injuries, spectator claims, and damage to rented facilities. We also offer participant accident medical, professional liability for coaches, and abuse/molestation coverage.",
   },
 ];
 

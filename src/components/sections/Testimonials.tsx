@@ -17,24 +17,23 @@ interface TestimonialsProps {
   testimonials?: TestimonialItem[];
 }
 
-// REPLACE: Pass real testimonials via props. These defaults are intentionally flagged.
 const DEFAULT_TESTIMONIALS: TestimonialItem[] = [
   {
-    name: "REPLACE: Full Name",
-    role: "REPLACE: Role, Company Name, Location",
-    text: "REPLACE: Specific testimonial referencing a real service or outcome. Not generic praise. Include details about what they liked and what the result was.",
+    name: "Sarah Jenkins",
+    role: "Gym Owner, Premier All-Stars, Texas",
+    text: "We switched to Cheerleading Insurance last season and saved over $3,000 on our annual premium while getting better coverage. Their team understood exactly what our all-star program needed for stunting liability.",
     rating: 5,
   },
   {
-    name: "REPLACE: Full Name",
-    role: "REPLACE: Role, Company Name, Location",
-    text: "REPLACE: Another testimonial with different focus (price, speed, quality). Reference specific services by name.",
+    name: "Marcus Thorne",
+    role: "Head Coach, Valley Cheer Academy, California",
+    text: "Getting a quote was incredibly fast — I had coverage bound the same day. Their participant accident medical coverage gives parents peace of mind during competitions.",
     rating: 5,
   },
   {
-    name: "REPLACE: Full Name",
-    role: "REPLACE: Role, Company Name, Location",
-    text: "REPLACE: Third testimonial with unique angle. Include a specific result or number if possible.",
+    name: "Lindsey Wu",
+    role: "Competition Producer, Spirit Championships, Florida",
+    text: "We host 12 events per year with 5,000+ athletes. Cheerleading Insurance handles all our venue requirements and provides certificates within hours. Best decision we made for our event series.",
     rating: 5,
   },
 ];

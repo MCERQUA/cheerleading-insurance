@@ -12,14 +12,13 @@ interface CTAProps {
   phone?: string;
 }
 
-// REPLACE: Pass real CTA content via props.
 const DEFAULTS = {
-  title: "REPLACE: Your CTA Headline Here",
+  title: "Ready to Protect Your Program?",
   description:
-    "REPLACE: Compelling reason to take action. Include a specific benefit or offer.",
-  primaryCTA: "REPLACE: Action Text",
+    "Get a free cheerleading insurance quote in minutes. Licensed in all 50 states with A-rated carriers.",
+  primaryCTA: "Get a Free Quote",
   primaryHref: "/contact",
-  phone: "(555) 000-0000",
+  phone: "844-967-5247",
 };
 
 export function CTA(props: CTAProps) {

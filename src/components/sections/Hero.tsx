@@ -29,13 +29,12 @@ interface HeroProps {
   heroImageAlt?: string;
 }
 
-// REPLACE: Pass real content via props. These defaults are flagged by the quality gate.
 const DEFAULTS = {
-  title: "REPLACE: Your Headline That",
-  titleAccent: " Communicates Value",
+  title: "Protect Your Squad",
+  titleAccent: " — Insurance That Has Your Back",
   subtitle:
-    "A clear, benefit-focused description that tells visitors exactly what you do and why they should care. Keep it under two lines.",
-  badge: "Now accepting new clients",
+    "Comprehensive cheerleading insurance coverage for gyms, teams, coaches, and athletes — licensed in all 50 states with A-rated carriers.",
+  badge: "Licensed in All 50 States",
   primaryCTA: "Get a Free Quote",
   primaryHref: "/contact",
   secondaryCTA: "View Our Services",

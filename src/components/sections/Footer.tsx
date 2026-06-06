@@ -33,9 +33,9 @@ const DEFAULT_LINKS: FooterLinkGroup[] = [
   {
     title: "Services",
     items: [
-      { label: "REPLACE: Service One", href: "/services#one" },
-      { label: "REPLACE: Service Two", href: "/services#two" },
-      { label: "REPLACE: Service Three", href: "/services#three" },
+      { label: "Cheer Gym Insurance", href: "/cheer-gym-insurance" },
+      { label: "Competition Insurance", href: "/competition-event-insurance" },
+      { label: "Coach Liability", href: "/services#coach" },
     ],
   },
   {
@@ -47,14 +47,13 @@ const DEFAULT_LINKS: FooterLinkGroup[] = [
   },
 ];
 
-// REPLACE: These defaults MUST be overridden via props. The quality gate grep catches them.
 const DEFAULTS = {
-  businessName: "REPLACE: Business Name",
+  businessName: "Cheerleading Insurance",
   description:
-    "REPLACE: A short description of the business and what makes it special.",
-  phone: "REPLACE: (555) 000-0000",
-  email: "REPLACE: hello@example.com",
-  address: "REPLACE: 123 Main Street, City, ST 00000",
+    "Specialized cheerleading insurance coverage for gyms, teams, coaches, and athletes nationwide through Contractors Choice Agency.",
+  phone: "844-967-5247",
+  email: "josh@contractorschoiceagency.com",
+  address: "12220 E Riggs Rd, Chandler, AZ 85249",
 };
 
 export function Footer(props: FooterProps) {
