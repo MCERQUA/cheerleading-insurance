@@ -1,20 +1,14 @@
 import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
-import { StitchHero } from "@/components/sections/StitchHero";
-import { StateSelector } from "@/components/sections/StateSelector";
-import { CoverageGrid } from "@/components/sections/CoverageGrid";
-import { TrustSignals } from "@/components/sections/TrustSignals";
-import { HowItWorks } from "@/components/sections/HowItWorks";
-import { WhyUs } from "@/components/sections/WhyUs";
-import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
 import { StitchCTA } from "@/components/sections/StitchCTA";
+import { ContactForm } from "@/components/sections/ContactForm";
 import { Footer } from "@/components/sections/Footer";
 
 export const metadata: Metadata = {
-  title: "Cheerleading Insurance FAQ — Frequently Asked Questions | Cheerleading Insurance",
+  title: "FAQ — Cheerleading Insurance Questions Answered",
   description:
-    "Answers to common questions about cheerleading insurance coverage, costs, requirements, USASF compliance, claims, and state regulations. Get informed before you buy.",
+    "Comprehensive answers to the most common cheerleading insurance questions. Coverage requirements, costs, USASF compliance, coach liability, participant accident medical, and claims. Call 844-967-5247.",
 };
 
 const navItems = [
@@ -24,126 +18,56 @@ const navItems = [
   { label: "Contact", href: "/contact" },
 ];
 
-const coverageCards = [
-  {
-    title: "Cheer Gym Insurance",
-    description:
-      "Comprehensive facility coverage including general liability, property, and participant medical for cheerleading gyms.",
-    href: "/services#cheer-gym",
-  },
-  {
-    title: "Team & Squad Insurance",
-    description:
-      "Affordable liability and accident medical coverage for cheer squads, youth teams, and recreation programs.",
-    href: "/services#team-squad",
-  },
-  {
-    title: "Competition & Event",
-    description:
-      "Event liability for competitions, showcases, and regional cheer events with instant COI generation.",
-    href: "/services#competition",
-  },
-  {
-    title: "Camp & Clinic Insurance",
-    description:
-      "Flexible coverage for summer cheer camps, stunt clinics, and short-term programs.",
-    href: "/services#camp",
-  },
-  {
-    title: "Coach Professional Liability",
-    description:
-      "Errors and omissions protection for cheer coaches, choreographers, and trainers.",
-    href: "/services#coach",
-  },
-  {
-    title: "Athlete Accident Insurance",
-    description:
-      "Medical coverage for athletes covering deductibles and out-of-pocket treatment costs.",
-    href: "/services#athlete",
-  },
-];
-
-const testimonials = [
-  {
-    name: "Sarah Jenkins",
-    role: "Gym Owner, Elite Cheer Texas",
-    text: "I had so many questions about what coverage our gym actually needed. The FAQ section answered most of them, and when I called, Josh walked me through the rest in minutes.",
-    rating: 5,
-  },
-  {
-    name: "Marcus Thorne",
-    role: "Head Coach, Florida Spirits",
-    text: "The FAQ about professional liability versus general liability finally made the distinction clear. Every cheer coach should read this before buying insurance.",
-    rating: 5,
-  },
-  {
-    name: "Lindsey Wu",
-    role: "Event Coordinator, West Coast Nationals",
-    text: "Finding clear answers about event insurance requirements was so easy here. The FAQ about additional insured endorsements saved me hours of back-and-forth with our venues.",
-    rating: 5,
-  },
-];
-
 const faqs = [
+  {
+    question: "What does cheerleading insurance cover?",
+    answer:
+      "Cheerleading insurance provides a bundle of coverages designed for the unique risks of the sport. General liability (CGL) protects against third-party bodily injury and property damage claims at your facility or events. Participant accident medical covers treatment costs for athletes injured during practices, competitions, or sanctioned activities. Coach professional liability insures against claims of negligent instruction or failure to supervise. Most policies also include abuse and molestation coverage, which is increasingly required by venues and governing bodies for youth-serving organizations. Additional endorsements can cover property damage to your gym, equipment theft, and cyber liability.",
+  },
   {
     question: "How much does cheerleading insurance cost?",
     answer:
-      "Cheerleading insurance costs vary based on coverage type and program size. General liability for a cheer gym typically ranges from $800 to $3,500 per year. Individual athlete coverage starts around $15 to $50 per season. Coach professional liability ranges from $200 to $600 annually. Competition event insurance is typically $300 to $2,000+ depending on the number of participants and venue requirements.",
+      "Cheerleading insurance costs depend on your program type, number of participants, coverage limits, and the state where you operate. A general liability policy for a small cheer gym with 30 to 50 athletes typically runs $1,200 to $3,000 per year with $1 million per occurrence limits. Larger all-star facilities with 200 or more competitive athletes can expect premiums between $3,000 and $7,000 annually for comprehensive coverage. Individual coach professional liability policies start around $200 to $600 per year. Competition event insurance ranges from $300 for a single-day local event to over $5,000 for a multi-day national competition with thousands of attendees.",
   },
   {
-    question: "Do you need insurance to start a cheer team?",
+    question: "Do I need insurance for my cheer gym?",
     answer:
-      "Yes. Most venues require proof of general liability insurance before allowing use of their facilities. If you have athletes, you need participant accident medical coverage. If you have coaches, you need professional liability. Most states also have legal requirements for youth sports insurance coverage.",
+      "Yes. Nearly every state requires cheerleading facilities to carry commercial general liability insurance, and most landlords will not lease you space without proof of coverage. If your gym is affiliated with USASF or USA Cheer, those organizations mandate specific minimum coverage levels including general liability, participant accident medical, and abuse and molestation coverage. Even without an affiliation, a single lawsuit from an injured spectator or a damaged rental property can cost tens of thousands of dollars in legal fees alone. Operating without insurance puts your business assets and personal finances at serious risk.",
   },
   {
-    question: "What does cheerleading general liability cover?",
+    question: "Is cheerleading stunting covered by general liability insurance?",
     answer:
-      "General liability (CGL) covers bodily injury to third parties (spectators, visitors) and property damage at your facility or events. It also covers personal and advertising injury. It does NOT typically cover injuries to your own athletes during participation -- that requires separate participant accident medical coverage.",
+      "Standard commercial general liability policies often exclude high-hazard activities like stunting, tumbling, and basket tosses. Specialized cheerleading insurance policies from carriers that underwrite the sport will explicitly include stunting and tumbling as covered activities. It is critical to verify that your policy does not contain an exclusion for aerial stunts or cheerleading-specific skills, as many general sports liability policies do. Always request written confirmation from your broker that stunting, tumbling, pyramids, and basket tosses are included before binding coverage.",
   },
   {
-    question: "Is stunting and tumbling covered?",
+    question: "What are the USASF insurance requirements for cheer gyms?",
     answer:
-      "Yes. Unlike standard sports liability policies that may exclude these activities, our cheerleading insurance policies specifically include stunting and tumbling as core covered risks. Always verify that your policy explicitly includes these high-risk activities.",
+      "The U.S. All Star Federation requires member gyms to carry a minimum of $1,000,000 per occurrence in commercial general liability with a $2,000,000 aggregate limit. Gyms must also maintain participant accident medical coverage for all registered athletes, professional liability insurance for all coaches, and abuse and molestation coverage. USASF also requires that the insurance carrier hold an A-rating from AM Best or equivalent, and gyms must be able to produce a Certificate of Insurance naming USASF as an additional insured upon request. Failure to maintain compliant coverage can result in loss of membership and ineligibility to compete at sanctioned events.",
   },
   {
-    question: "What are the USASF insurance requirements?",
+    question: "Do cheer coaches need professional liability insurance?",
     answer:
-      "The U.S. All Star Federation requires member gyms to carry minimum $1,000,000 per occurrence general liability, participant accident medical coverage, professional liability for coaches, and abuse/molestation coverage. USASF-sanctioned events require additional event-specific liability coverage.",
+      "Yes. Coaches make dozens of safety-critical decisions every practice, from approving stunt progressions to determining whether an athlete is fit to tumble. If a parent alleges that a coach negligently instructed a stunt that resulted in injury, the coach can be named individually in a lawsuit even if the gym has its own general liability policy. Professional liability, also called errors and omissions insurance, covers legal defense costs, settlements, and judgments arising from claims of negligent instruction, improper supervision, or failure to follow safety protocols. Independent contractors and private lesson instructors especially need their own policy, as the gym insurance typically does not extend to non-employees.",
   },
   {
-    question: "What are the USA Cheer insurance requirements?",
+    question: "What is participant accident medical coverage?",
     answer:
-      "USA Cheer requires registered cheer programs and coaches to maintain general liability with minimum limits of $1,000,000 per occurrence, participant accident medical coverage, and professional liability for coaches. USA Cheer membership includes limited insurance coverage, but many programs need additional coverage.",
+      "Participant accident medical coverage pays for medical treatment when an athlete is injured during a covered cheerleading activity, regardless of who is at fault. It acts as secondary coverage, meaning it kicks in after the athlete's personal health insurance has paid its portion. It covers deductibles, copays, coinsurance, and treatment that the primary insurer denies. Typical policies provide benefit limits of $25,000 to $100,000 per injured participant with a deductible ranging from $0 to $250. This coverage is essential because general liability will not pay for injuries to your own athletes, and without it families must file a liability claim to recover medical costs.",
   },
   {
-    question: "What is participant accident medical insurance?",
+    question: "How quickly can I get a certificate of insurance?",
     answer:
-      "Participant accident medical insurance covers medical expenses for athletes injured during cheerleading activities, including practices and competitions. It pays after the athlete's personal health insurance and covers deductibles, copays, and treatment that health insurance does not cover.",
+      "Once your policy is bound and payment is processed, certificates of insurance are available immediately for download through our online portal. Standard COIs with additional insured endorsements for a single venue are typically generated the same business day. For complex requests involving multiple venues, specialized wording requirements, or endorsement modifications, turnaround is usually within 24 hours. We understand that competition venues, landlords, and event producers often require COIs on short notice, and our cheer-specific process is designed to move faster than a generalist agency.",
   },
   {
-    question: "What is coach professional liability insurance?",
+    question: "Does cheerleading insurance cover competitions and events?",
     answer:
-      "Coach professional liability insurance protects cheer coaches against claims of negligence, improper instruction, failure to properly supervise, and other professional errors. This is critical because coaches make hundreds of decisions daily about athlete safety, stunt progression, and training techniques.",
+      "Yes. Competition and event insurance is a specialized policy that covers bodily injury to spectators and participants, property damage to the venue, and personal and advertising injury arising from the event. Event producers can purchase single-event policies for a specific competition date or annual policies that cover all events in a calendar year. Coverage typically includes additional insured endorsements for each venue, and policies can be endorsed for multi-day events, travel competitions, and events held across state lines. Most venues require a minimum of $1,000,000 per occurrence and will need to be named as an additional insured on the COI before granting access.",
   },
   {
-    question: "Do I need abuse/molestation coverage for my cheer gym?",
+    question: "What states do you provide cheerleading insurance in?",
     answer:
-      "Yes. Abuse and molestation coverage is increasingly critical for any youth-serving organization. Many competition venues, USASF, and state regulations now require it. This coverage pays for legal defense costs, settlements, and judgments related to allegations of abuse.",
-  },
-  {
-    question: "Are you licensed in my state?",
-    answer:
-      "Yes. Cheerleading Insurance is licensed and operational in all 50 US States. We understand state-specific insurance regulations and tailor policies to meet local requirements wherever you operate.",
-  },
-  {
-    question: "How quickly can I get a Certificate of Insurance (COI)?",
-    answer:
-      "Once your payment is processed, your COIs are available immediately for download. We can generate certificates with additional insured endorsements quickly -- often within the same business day.",
-  },
-  {
-    question: "Can I switch my cheerleading insurance mid-year?",
-    answer:
-      "Yes. You can switch insurance providers at any time. Check your current policy for cancellation terms, ensure there is no gap in coverage during the transition, and make sure your new policy is active before canceling the old one. Cheer Insurance makes switching easy with instant quotes and same-day coverage.",
+      "Cheerleading Insurance, operated through Contractors Choice Agency, is licensed to write policies in all 50 US states. We hold active insurance licenses in every jurisdiction and understand the state-specific regulations that affect your coverage, from Texas UIL requirements for school programs to California's additional insured statutes. Whether your gym is in Florida, your competition tour spans six states, or your coaches operate across state lines, we can provide seamless coverage with no gaps. Our NPN is 8608479 and all policies are placed with A-rated carriers.",
   },
 ];
 
@@ -171,7 +95,7 @@ const footerLinks = [
 export default function FAQPage() {
   return (
     <>
-      {/* Section 1: Hero */}
+      {/* Section 1: Navbar */}
       <Navbar
         businessName="Cheerleading Insurance"
         logoSrc="/logo.png"
@@ -179,71 +103,55 @@ export default function FAQPage() {
         navItems={navItems}
         cta={{ label: "Get a Quote", href: "/contact" }}
       />
-      <StitchHero
-        h1="Cheerleading Insurance FAQ — Your Questions Answered"
-        subtitle="Find answers to the most common questions about cheerleading insurance coverage, costs, requirements, and claims. Still have questions? Call us at 844-967-5247."
-        ctaText="Get a Free Quote"
-        ctaHref="/contact"
-        secondaryCTA="Find your state"
-        secondaryHref="#states"
-        heroImage="/images/hero-stunt.png"
-      />
 
-      {/* Section 2: State Selector */}
-      <StateSelector h2="Ready to secure your program?" />
+      {/* Section 2: Hero */}
+      <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(150,53,154,0.5) 50%, rgba(238,15,136,0.7) 100%)",
+          }}
+        />
+        <div
+          className="absolute bottom-0 left-0 w-full h-1"
+          style={{
+            background: "linear-gradient(90deg, #EB027B 0%, #F76104 100%)",
+          }}
+        />
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 md:px-8 text-center">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-extrabold text-white mb-6 leading-tight">
+            Frequently Asked Questions
+          </h1>
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto leading-relaxed">
+            Everything you need to know about cheerleading insurance — from coverage requirements to costs and claims.
+          </p>
+        </div>
+      </section>
 
-      {/* Section 3: Coverage Types */}
-      <CoverageGrid
-        h2="Coverage Tailored to Your Role"
-        subtitle="Specialized protection for every aspect of the cheer industry."
-        ctaText="Learn More"
-        cards={coverageCards}
-      />
-
-      {/* Section 4: Trust Signals */}
-      <TrustSignals />
-
-      {/* Section 5: How It Works */}
-      <HowItWorks h2="Get Protected in Three Simple Steps" />
-
-      {/* Section 6: FAQ Highlight */}
-      <WhyUs
-        h2="Comprehensive Cheerleading Insurance Answers"
-        description="We have compiled the most frequently asked questions about cheerleading insurance based on real conversations with gym owners, coaches, competition producers, and parents across all 50 states. Our answers draw from 21 years of specialized experience in the cheerleading insurance industry. If your question is not answered below, contact us directly at 844-967-5247."
-        checks={[
-          { text: "Answers based on real customer questions" },
-          { text: "21 years of specialized insurance experience" },
-          { text: "Covers costs, requirements, and compliance" },
-          { text: "USASF and USA Cheer compliant guidance" },
-        ]}
-        imageSrc="/images/home-img1.png"
-        imageAlt="Cheerleading Insurance FAQ answers"
-      />
-
-      {/* Section 7: Testimonials */}
-      <Testimonials
-        label="Testimonials"
-        title="Trusted by "
-        titleAccent="Champions"
-        testimonials={testimonials}
-      />
-
-      {/* Section 8: FAQ */}
+      {/* Section 3: FAQ Accordion */}
       <FAQ
         eyebrow="FAQ"
-        title="Frequently Asked Questions"
-        subtitle="Everything you need to know about cheerleading insurance."
+        title="Cheerleading Insurance Questions"
+        subtitle="Detailed answers to the questions gym owners, coaches, and event producers ask most often."
         faqs={faqs}
       />
 
-      {/* Section 9: Bottom CTA */}
-      <StitchCTA
-        h2="Ready to protect your program?"
-        description="Still have questions? Call us at 844-967-5247 or request a free quote online. Our cheer insurance specialists are ready to help."
-        ctaText="Get Started"
-        ctaHref="/contact"
+      {/* Section 4: Contact Form */}
+      <ContactForm
+        title="Still Have Questions About"
+        titleAccent=" Cheer Insurance?"
+        subtitle="Our cheerleading insurance specialists are ready to help. Fill out the form or call us directly — we respond to all inquiries within one business day."
+        fields={[
+          { name: "name", label: "Name", type: "text", required: true, placeholder: "Your full name" },
+          { name: "email", label: "Email", type: "email", required: true, placeholder: "you@example.com" },
+          { name: "phone", label: "Phone", type: "tel", required: false, placeholder: "(555) 000-0000" },
+          { name: "program", label: "Program Type", type: "text", required: false, placeholder: "e.g. All-star gym, school squad, event producer" },
+          { name: "message", label: "Your Question", type: "textarea", required: true, placeholder: "Tell us what you need help with..." },
+        ]}
       />
 
+      {/* Section 5: Footer */}
       <Footer
         businessName="Cheerleading Insurance"
         description="The nation's leading specialized insurance provider for the competitive cheerleading industry. Licensed in all 50 states with A-rated carriers."
