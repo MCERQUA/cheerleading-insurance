@@ -221,7 +221,7 @@ export default function TexasCheerleadingInsurancePage() {
         cta={{ label: "Get a Quote", href: "/contact" }}
       />
 
-      <StitchHero
+      <Hero
         h1="Texas Cheerleading Insurance — Protecting the Spirit of the Lone Star State"
         subtitle="Specialized insurance for Texas cheer gyms, high school squads, all-star programs, and competition producers. UIL-aligned coverage. Licensed in all 50 states."
         ctaText="Get a Texas Quote"
@@ -229,16 +229,16 @@ export default function TexasCheerleadingInsurancePage() {
         heroImage="/images/texas-cheerleading-insurance-img0.png"
       />
 
-      <TrustSignals />
+      <TrustBar />
 
-      <CoverageGrid
+      <FeatureGrid
         h2="Elite Coverage for Texas Athletics"
         subtitle="Specialized protection designed for the unique demands of Texas cheerleading programs."
         ctaText="Learn More"
         cards={coverageCards}
       />
 
-      <WhyUs
+      <WhyChooseUs
         h2="Texas-Grade Safety Compliance"
         description="We understand Texas-specific cheerleading requirements, from UIL regulations to the state's unique athletic association rules. Our policies are built to meet and exceed every compliance standard in the Lone Star State."
         checks={[

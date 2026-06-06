@@ -257,7 +257,7 @@ export default function CompetitionEventInsurancePage() {
         navItems={navItems}
         cta={{ label: "Get a Quote", href: "/contact" }}
       />
-      <StitchHero
+      <Hero
         h1="Competition & Event Insurance — Protection for Every Performance"
         subtitle="Comprehensive event liability and participant medical coverage for cheerleading competitions, showcases, and performances. From local showcases to national championships."
         ctaText="Get an Event Quote"
@@ -266,7 +266,7 @@ export default function CompetitionEventInsurancePage() {
       />
 
       {/* Section 2: Elite Coverage for Elite Events */}
-      <CoverageGrid
+      <FeatureGrid
         h2="Elite Coverage for Elite Events"
         subtitle="Specialized insurance solutions for every type of cheerleading event."
         ctaText="Get a Quote"
@@ -274,17 +274,17 @@ export default function CompetitionEventInsurancePage() {
       />
 
       {/* Section 3: Maximum Protection */}
-      <CoverageGrid
+      <FeatureGrid
         h2="Maximum Protection"
         subtitle="Comprehensive coverage layers that shield your event from every angle."
         cards={coverageCards}
       />
 
       {/* Section 4: Trust Signals */}
-      <TrustSignals />
+      <TrustBar />
 
       {/* Section 5: Fast-Track Claims */}
-      <HowItWorks h2="Fast-Track Claims" steps={claimsSteps} />
+      <Steps h2="Fast-Track Claims" steps={claimsSteps} />
 
       {/* Section 6: Flexible Pricing */}
       <section className="py-24 bg-card/30">
@@ -359,7 +359,7 @@ export default function CompetitionEventInsurancePage() {
       />
 
       {/* Section 8: Final CTA */}
-      <StitchCTA
+      <CTABand
         h2="Ready to Secure Your Event?"
         description="From local showcases to national championships, we provide the coverage your event needs."
         ctaText="Start Your Event Quote"
