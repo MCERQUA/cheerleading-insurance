@@ -1,7 +1,7 @@
 {
   "threshold": 0.85,
   "strict": false,
-  "averageScore": 0.42,
+  "averageScore": 0.881,
   "allFound": true,
   "allPagesPass": false,
   "pages": [
@@ -18,10 +18,10 @@
         "ServicePageJsonLd",
         "FAQJsonLd",
         "Navbar",
-        "StitchHero",
-        "CoverageGrid",
-        "TrustSignals",
-        "CoverageGrid",
+        "Hero",
+        "ServicesGrid",
+        "TrustBar",
+        "FeatureGrid",
         "HowItWorks",
         "FAQ",
         "ContactForm",
@@ -40,6 +40,8 @@
         "Image",
         "Link",
         "Link",
+        "Link",
+        "ArrowRight",
         "Link",
         "ArrowRight",
         "Link",
@@ -72,13 +74,11 @@
         "MapPin",
         "Link"
       ],
-      "matchedStrict": 2,
+      "matchedStrict": 4,
       "matchedAny": 5,
-      "score": 0.7,
+      "score": 0.9,
       "notes": [
-        "loose match for type=services-grid: used <FAQJsonLd/>",
-        "loose match for type=feature-grid: used <HowItWorks/>",
-        "loose match for type=benefits-grid: used <FAQ/>"
+        "loose match for type=benefits-grid: used <FAQJsonLd/>"
       ]
     },
     {
@@ -91,13 +91,13 @@
         "FileText",
         "CheckCircle",
         "Navbar",
-        "StitchHero",
-        "CoverageGrid",
-        "CoverageGrid",
-        "TrustSignals",
-        "HowItWorks",
+        "Hero",
+        "FeatureGrid",
+        "FeatureGrid",
+        "TrustBar",
+        "Steps",
         "FAQ",
-        "StitchCTA",
+        "CTABand",
         "Footer",
         "Logo",
         "Link",
@@ -135,17 +135,11 @@
         "MapPin",
         "Link"
       ],
-      "matchedStrict": 0,
-      "matchedAny": 4,
-      "score": 0.286,
+      "matchedStrict": 6,
+      "matchedAny": 7,
+      "score": 0.929,
       "notes": [
-        "loose match for type=hero: used <HowItWorks/>",
-        "loose match for type=feature-grid: used <FAQ/>",
-        "loose match for type=feature-grid: used <StitchCTA/>",
-        "loose match for type=process: used <FAQAccordion/>",
-        "NO match for type=feature-grid",
-        "NO match for type=faq",
-        "NO match for type=cta-band"
+        "loose match for type=feature-grid: used <TrustBar/>"
       ]
     },
     {
@@ -156,11 +150,11 @@
       "renderedComponents": [
         "InsuranceAgencyJsonLd",
         "Navbar",
-        "StitchHero",
-        "CoverageGrid",
-        "TrustSignals",
+        "Hero",
+        "FeatureGrid",
+        "TrustBar",
         "HowItWorks",
-        "WhyUs",
+        "WhyChooseUs",
         "Testimonials",
         "FAQ",
         "StitchCTA",
@@ -206,19 +200,14 @@
         "FAQAccordion",
         "Link"
       ],
-      "matchedStrict": 0,
-      "matchedAny": 5,
-      "score": 0.278,
+      "matchedStrict": 5,
+      "matchedAny": 9,
+      "score": 0.778,
       "notes": [
-        "loose match for type=hero: used <HowItWorks/>",
-        "loose match for type=trust-bar: used <Testimonials/>",
-        "loose match for type=feature-grid: used <FAQ/>",
-        "loose match for type=feature-grid: used <StitchCTA/>",
-        "loose match for type=process: used <FAQAccordion/>",
-        "NO match for type=benefits-grid",
-        "NO match for type=testimonials",
-        "NO match for type=faq",
-        "NO match for type=cta-band"
+        "loose match for type=feature-grid: used <HowItWorks/>",
+        "loose match for type=process: used <WhyChooseUs/>",
+        "loose match for type=benefits-grid: used <Testimonials/>",
+        "loose match for type=testimonials: used <FAQ/>"
       ]
     },
     {
@@ -228,10 +217,10 @@
       "expectedSections": 6,
       "renderedComponents": [
         "Navbar",
-        "StitchHero",
-        "TrustSignals",
-        "CoverageGrid",
-        "WhyUs",
+        "Hero",
+        "TrustBar",
+        "FeatureGrid",
+        "WhyChooseUs",
         "Testimonials",
         "FAQ",
         "ContactForm",
@@ -282,16 +271,11 @@
         "MapPin",
         "Link"
       ],
-      "matchedStrict": 0,
-      "matchedAny": 5,
-      "score": 0.417,
+      "matchedStrict": 5,
+      "matchedAny": 6,
+      "score": 0.917,
       "notes": [
-        "loose match for type=hero: used <Testimonials/>",
-        "loose match for type=feature-grid: used <FAQ/>",
-        "loose match for type=feature-grid: used <ContactForm/>",
-        "loose match for type=testimonials: used <FAQAccordion/>",
-        "loose match for type=contact-form: used <HTMLFormElement/>",
-        "NO match for type=faq"
+        "loose match for type=feature-grid: used <TrustBar/>"
       ]
     }
   ]
