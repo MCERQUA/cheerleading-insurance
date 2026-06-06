@@ -1,0 +1,17 @@
+{
+  "/api/contact/route": "/api/contact",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/competition-event-insurance/page": "/competition-event-insurance",
+  "/contact/page": "/contact",
+  "/cheer-gym-insurance/page": "/cheer-gym-insurance",
+  "/blog/page": "/blog",
+  "/privacy/page": "/privacy",
+  "/services/page": "/services",
+  "/terms/page": "/terms",
+  "/page": "/",
+  "/blog/what-to-know-about-cheerleading-insurance/page": "/blog/what-to-know-about-cheerleading-insurance",
+  "/faq/page": "/faq",
+  "/texas-cheerleading-insurance/page": "/texas-cheerleading-insurance"
+}
