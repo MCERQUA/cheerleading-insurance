@@ -1,0 +1,351 @@
+{
+  "cheer-gym-insurance": {
+    "sectionCount": 5,
+    "sections": [
+      {
+        "type": "services-grid",
+        "h2": "Elite Coverage for Every Aspect",
+        "cardCount": 6,
+        "subHeadings": [
+          "Elite Coverage for Every Aspect",
+          "General Liability",
+          "Equipment & Property",
+          "Participant Medical",
+          "Professional Liability",
+          "SAM Coverage",
+          "Hired/Non-Owned Auto"
+        ]
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Why Professional Gyms Choose Us",
+        "cardCount": 2,
+        "imgCount": 1,
+        "subHeadings": [
+          "Why Professional Gyms Choose Us",
+          "No Stunting Height Restrictions",
+          "A-Rated Carriers Only",
+          "Instant Digital Certificates",
+          "Cheer-Specific Risk Management"
+        ]
+      },
+      {
+        "type": "services-grid",
+        "h2": "Transparent Facility Pricing",
+        "ctaText": "Select Starter",
+        "cardCount": 3,
+        "subHeadings": [
+          "Transparent Facility Pricing",
+          "Starter",
+          "Elite",
+          "Pro"
+        ]
+      },
+      {
+        "type": "faq",
+        "h2": "Frequently Asked Questions",
+        "subHeadings": [
+          "Frequently Asked Questions"
+        ]
+      },
+      {
+        "type": "contact-form",
+        "h2": "Ready to Protect Your Squad?",
+        "ctaText": "Submit Quote Request",
+        "subHeadings": [
+          "Ready to Protect Your Squad?"
+        ]
+      }
+    ],
+    "colorsUsed": [
+      "#46352E",
+      "#5A0060",
+      "#FFA9FB",
+      "#362720",
+      "#FFDAD6",
+      "#571E00",
+      "#7C2E00",
+      "#E2BFB1",
+      "#2B1C16",
+      "#FFB595",
+      "#93000A",
+      "#41312A"
+    ],
+    "buttonStyles": {
+      "primary": "bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-lg text-label-lg font-bold scale-95 active:scale-90 transition-transform"
+    },
+    "hasHeader": true,
+    "hasFooter": true
+  },
+  "competition-event-insurance": {
+    "sectionCount": 7,
+    "sections": [
+      {
+        "type": "hero",
+        "h1": "Competition & Event Insurance \u2014 Protection for Every Performance.",
+        "ctaText": "Get a Quote arrow_forward",
+        "imgCount": 1
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Elite Coverage for Elite Events",
+        "cardCount": 5,
+        "subHeadings": [
+          "Elite Coverage for Elite Events",
+          "National Championships",
+          "Regional Qualifiers",
+          "Clinics & Camps",
+          "Showcases",
+          "Multi-Day Festivals"
+        ]
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Maximum Protection",
+        "cardCount": 4,
+        "subHeadings": [
+          "Maximum Protection",
+          "General Liability",
+          "Participant Medical",
+          "Professional Liability",
+          "Hired Auto"
+        ]
+      },
+      {
+        "type": "section-3",
+        "h2": "Fast-Track Claims",
+        "subHeadings": [
+          "Fast-Track Claims",
+          "1. Report Incident",
+          "2. Documentation",
+          "3. Resolution"
+        ]
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Flexible Pricing for Every Scale",
+        "ctaText": "Open Price Estimator",
+        "cardCount": 2,
+        "subHeadings": [
+          "Flexible Pricing for Every Scale",
+          "Sample Rates"
+        ]
+      },
+      {
+        "type": "faq",
+        "h2": "Event FAQ",
+        "subHeadings": [
+          "Event FAQ"
+        ]
+      },
+      {
+        "type": "section-6",
+        "h2": "Ready to Secure Your Event?",
+        "ctaText": "Start Your Quote",
+        "subHeadings": [
+          "Ready to Secure Your Event?"
+        ]
+      }
+    ],
+    "colorsUsed": [
+      "#F8DDD3",
+      "#360F00",
+      "#690005",
+      "#FF690B",
+      "#FFD9E3",
+      "#3E001F",
+      "#A23F00",
+      "#FFB4AB",
+      "#37003B",
+      "#FFDAD6",
+      "#170B06",
+      "#5A0060"
+    ],
+    "buttonStyles": {
+      "primary": "bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-lg font-bold hover:bg-secondary-container transition-all active:scale-95"
+    },
+    "hasHeader": false,
+    "hasFooter": true
+  },
+  "home": {
+    "sectionCount": 9,
+    "sections": [
+      {
+        "type": "hero",
+        "h1": "Protect Your Squad \u2014 Cheerleading Insurance That Has Your Back",
+        "ctaText": "Get a Free Quote",
+        "imgCount": 1
+      },
+      {
+        "type": "section-1",
+        "h2": "Ready to secure your program?",
+        "subHeadings": [
+          "Ready to secure your program?"
+        ]
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Coverage Tailored to Your Role",
+        "ctaText": "Learn More arrow_forward",
+        "cardCount": 6,
+        "subHeadings": [
+          "Coverage Tailored to Your Role",
+          "Cheer Gym Insurance",
+          "Team & Squad Insurance",
+          "Competition & Event",
+          "Camp & Clinic Insurance",
+          "Coach Professional Liability",
+          "Athlete Accident Insurance"
+        ]
+      },
+      {
+        "type": "feature-grid",
+        "cardCount": 4
+      },
+      {
+        "type": "process",
+        "h2": "Get Protected in Three Simple Steps",
+        "cardCount": 3,
+        "subHeadings": [
+          "Get Protected in Three Simple Steps",
+          "Select Your State",
+          "Choose Your Coverage",
+          "Get Your Quote"
+        ]
+      },
+      {
+        "type": "section-5",
+        "h2": "Expertise in the \"Stunt\" Industry",
+        "imgCount": 1,
+        "subHeadings": [
+          "Expertise in the \"Stunt\" Industry"
+        ]
+      },
+      {
+        "type": "process",
+        "h2": "Trusted by Champions",
+        "cardCount": 3,
+        "subHeadings": [
+          "Trusted by Champions",
+          "Sarah Jenkins",
+          "Marcus Thorne",
+          "Lindsey Wu"
+        ]
+      },
+      {
+        "type": "process",
+        "h2": "Frequently Asked Questions",
+        "subHeadings": [
+          "Frequently Asked Questions"
+        ]
+      },
+      {
+        "type": "section-8",
+        "h2": "Ready to protect your program?",
+        "ctaText": "Get Started",
+        "subHeadings": [
+          "Ready to protect your program?"
+        ]
+      }
+    ],
+    "colorsUsed": [
+      "#360F00",
+      "#571E00",
+      "#93000A",
+      "#FFD6F9",
+      "#FFA9FB",
+      "#8D004E",
+      "#FFB4AB",
+      "#000000",
+      "#E2BFB1",
+      "#3D2D26",
+      "#D871D9",
+      "#3E001F"
+    ],
+    "buttonStyles": {
+      "primary": "bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-2.5 rounded-full font-bold hover:bg-secondary transition-all duration-300 scale-95 active:scale-90 shadow-lg shadow-primary-container/20",
+      "secondary": "hidden sm:flex items-center gap-2 text-on-surface-variant font-bold font-label-lg text-label-lg px-6 py-2.5 rounded-full border border-outline-variant hover:border-secondary hover:text-secondary transition-all duration-300 scale-95 active:scale-90"
+    },
+    "hasHeader": false,
+    "hasFooter": true
+  },
+  "texas-cheerleading-insurance": {
+    "sectionCount": 6,
+    "sections": [
+      {
+        "type": "hero",
+        "h1": "Texas Cheerleading Insurance \u2014 Protecting the Spirit of the Lone Star State.",
+        "ctaText": "Get a Texas Quote",
+        "imgCount": 1
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Elite Coverage for Texas Athletics",
+        "ctaText": "Learn More chevron_right",
+        "cardCount": 4,
+        "subHeadings": [
+          "Elite Coverage for Texas Athletics",
+          "All-Star Gyms",
+          "High School Squads",
+          "Independent Coaches",
+          "Event Insurance"
+        ]
+      },
+      {
+        "type": "feature-grid",
+        "h2": "Texas-Grade Safety Compliance",
+        "cardCount": 2,
+        "imgCount": 1,
+        "subHeadings": [
+          "Texas-Grade Safety Compliance",
+          "UIL Aligned Coverage",
+          "Concussion Protocols",
+          "Safety Certifications"
+        ]
+      },
+      {
+        "type": "process",
+        "h2": "Trusted by Lone Star Legends",
+        "cardCount": 3,
+        "subHeadings": [
+          "Trusted by Lone Star Legends"
+        ]
+      },
+      {
+        "type": "contact-form",
+        "h2": "Secure Your Texas Program Today",
+        "ctaText": "Generate My Quote",
+        "cardCount": 4,
+        "subHeadings": [
+          "Secure Your Texas Program Today"
+        ]
+      },
+      {
+        "type": "section-5",
+        "h2": "Texas Cheer Questions",
+        "subHeadings": [
+          "Texas Cheer Questions"
+        ]
+      }
+    ],
+    "colorsUsed": [
+      "#2B1C16",
+      "#360F00",
+      "#1D100B",
+      "#FFDBCD",
+      "#FFB595",
+      "#5A0060",
+      "#FF479B",
+      "#79177F",
+      "#93000A",
+      "#FFD6F9",
+      "#FFA9FB",
+      "#A98A7D"
+    ],
+    "buttonStyles": {
+      "primary": "bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-bold scale-95 active:scale-90 transition-transform hover:bg-brand-pink transition-colors duration-300"
+    },
+    "hasHeader": false,
+    "hasFooter": true
+  }
+}

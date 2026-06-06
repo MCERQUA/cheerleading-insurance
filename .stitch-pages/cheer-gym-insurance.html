@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cheer Gym Insurance | Pro-Level Protection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#46352e",
+                        "on-tertiary-container": "#5a0060",
+                        "tertiary-fixed-dim": "#ffa9fb",
+                        "surface-container-high": "#362720",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#571e00",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-surface-variant": "#e2bfb1",
+                        "surface-container": "#2b1c16",
+                        "primary": "#ffb595",
+                        "error-container": "#93000a",
+                        "surface-variant": "#41312a",
+                        "inverse-primary": "#a23f00",
+                        "on-secondary-fixed": "#3e001f",
+                        "inverse-surface": "#f8ddd3",
+                        "tertiary": "#ffa9fb",
+                        "secondary-container": "#ff479b",
+                        "surface-container-highest": "#41312a",
+                        "primary-container": "#ff690b",
+                        "on-tertiary-fixed": "#37003b",
+                        "on-surface": "#f8ddd3",
+                        "outline": "#a98a7d",
+                        "on-error": "#690005",
+                        "inverse-on-surface": "#3d2d26",
+                        "tertiary-fixed": "#ffd6f9",
+                        "surface-tint": "#ffb595",
+                        "surface": "#1d100b",
+                        "outline-variant": "#5a4137",
+                        "secondary-fixed": "#ffd9e3",
+                        "on-tertiary": "#5a0060",
+                        "on-primary-container": "#571e00",
+                        "secondary": "#ffb0ca",
+                        "on-secondary": "#640036",
+                        "tertiary-container": "#d871d9",
+                        "surface-dim": "#1d100b",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#360f00",
+                        "on-tertiary-fixed-variant": "#79177f",
+                        "surface-container-low": "#261812",
+                        "on-secondary-fixed-variant": "#8d004e",
+                        "on-background": "#f8ddd3",
+                        "secondary-fixed-dim": "#ffb0ca",
+                        "primary-fixed": "#ffdbcd",
+                        "background": "#1d100b",
+                        "surface-container-lowest": "#170b06",
+                        "primary-fixed-dim": "#ffb595",
+                        "on-secondary-container": "#58002e",
+                        "brand-orange": "#FF690B",
+                        "brand-pink": "#EE0F88",
+                        "brand-yellow": "#FFC90B"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "12px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "40px", "fontWeight": "800"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "display-lg": ["72px", {"lineHeight": "76px", "letterSpacing": "-0.04em", "fontWeight": "900"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #f8ddd3;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .stunt-meter-gradient {
+            background: linear-gradient(90deg, #EE0F88 0%, #FF690B 100%);
+        }
+        .glass-card {
+            background: rgba(26, 26, 26, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid #333333;
+        }
+        .energy-line {
+            height: 4px;
+            background: linear-gradient(90deg, #5a0060, #EE0F88);
+        }
+        .neo-brutalist-border {
+            box-shadow: 4px 4px 0px #FF690B;
+        }
+        .faq-accordion[open] .material-symbols-outlined {
+            transform: rotate(180deg);
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.9) 100%);
+        }
+    </style>
+</head>
+<body class="dark selection:bg-brand-pink selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 z-50 w-full bg-background/80 backdrop-blur-md border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-display-lg text-headline-sm font-black italic tracking-tighter text-secondary">Cheerleader Insurance</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-lg text-label-lg" href="#">Coverage</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">Resources</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">States</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">Contact</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-lg text-label-lg font-bold scale-95 active:scale-90 transition-transform">Get a Quote</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-on-surface">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-[90vh] flex items-center pt-20">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 hero-overlay z-10"></div>
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD3x4UGAixrYtSOxXzUVxAxm4OM--0HNoJ819TQwb4gsNeeX1Q-vWQ_BC6WBwdrcXp5W-hnd7q5FnbQWZBKGL3DFEaBZ1bTTDOfEdVAyhZVuDaMVr0NX41QAzJCCuPXuHNDKSXB87G1LYOZ0uOkX-FtFTxfbXXQKh6Kq7q2gO-9OeM9s-dBCEp2DDGuczVW_enZ-zOP-WhJiLaHtIiBbxKSacvqnnkomgQRmQ-he5Xu-6tQMqRe5iUOLrtYFRUQiofvoqDT3MOvErrN');"></div>
+</div>
+<div class="relative z-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 rounded-full bg-brand-pink text-white font-label-lg text-label-lg mb-6 uppercase tracking-widest">Gym Owner Specialization</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-white mb-6 leading-tight">
+                    Cheer Gym Insurance — <span class="text-brand-orange">Pro-Level Protection</span> for Your Facility.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+                    Specialized coverage for cheer and tumbling gyms. We handle the complex risks of elite athletics so you can focus on perfecting the stunts.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-brand-orange hover:bg-brand-pink text-white px-8 py-4 rounded-full font-label-lg text-label-lg font-bold transition-all duration-300 transform hover:scale-105">
+                        Get a Fast Quote
+                    </button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-full font-label-lg text-label-lg font-bold hover:bg-white/10 transition-all">
+                        View Coverage Details
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- Key Coverages Grid -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">Elite Coverage for Every Aspect</h2>
+<div class="w-24 h-1 stunt-meter-gradient mx-auto mb-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- General Liability -->
+<div class="glass-card p-8 rounded-card relative overflow-hidden group hover:border-brand-pink transition-colors">
+<div class="energy-line absolute top-0 left-0 w-full"></div>
+<div class="mb-6 text-brand-yellow">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">General Liability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Comprehensive protection against third-party bodily injury and property damage occurring on your gym premises.</p>
+</div>
+<!-- Equipment & Property -->
+<div class="glass-card p-8 rounded-card relative overflow-hidden group hover:border-brand-pink transition-colors">
+<div class="energy-line absolute top-0 left-0 w-full opacity-50"></div>
+<div class="mb-6 text-brand-yellow">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">Equipment &amp; Property</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Protect your spring floors, tumbling mats, and safety gear from fire, theft, or natural disasters.</p>
+</div>
+<!-- Participant Medical -->
+<div class="glass-card p-8 rounded-card relative overflow-hidden group hover:border-brand-pink transition-colors">
+<div class="energy-line absolute top-0 left-0 w-full"></div>
+<div class="mb-6 text-brand-yellow">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">Participant Medical</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Accident medical coverage for your athletes, filling the gaps in their personal health insurance policies.</p>
+</div>
+<!-- Professional Liability -->
+<div class="glass-card p-8 rounded-card relative overflow-hidden group hover:border-brand-pink transition-colors">
+<div class="energy-line absolute top-0 left-0 w-full opacity-50"></div>
+<div class="mb-6 text-brand-yellow">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">Professional Liability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Protection for your coaching staff against claims of negligence or improper instruction during training.</p>
+</div>
+<!-- SAM Coverage -->
+<div class="glass-card p-8 rounded-card relative overflow-hidden group hover:border-brand-pink transition-colors">
+<div class="energy-line absolute top-0 left-0 w-full"></div>
+<div class="mb-6 text-brand-yellow">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">SAM Coverage</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Critical Sexual Abuse and Molestation coverage, providing defense and liability protection for your organization.</p>
+</div>
+<!-- Hired/Non-Owned Auto -->
+<div class="glass-card p-8 rounded-card relative overflow-hidden group hover:border-brand-pink transition-colors">
+<div class="energy-line absolute top-0 left-0 w-full opacity-50"></div>
+<div class="mb-6 text-brand-yellow">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">Hired/Non-Owned Auto</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Liability coverage for vehicles used for gym business, including staff running errands or travel to competitions.</p>
+</div>
+</div>
+</section>
+<!-- Feature Checklist -->
+<section class="bg-surface-container-lowest py-24 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-white mb-8">Why Professional Gyms Choose Us</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-orange bg-brand-orange/10 p-2 rounded-full">check_circle</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-1">No Stunting Height Restrictions</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We understand the sport. Our policies cover full-height elite stunting without penalty.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-orange bg-brand-orange/10 p-2 rounded-full">check_circle</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-1">A-Rated Carriers Only</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Every policy is backed by top-tier insurance carriers with superior financial strength.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-orange bg-brand-orange/10 p-2 rounded-full">check_circle</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-1">Instant Digital Certificates</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Need a COI for a competition venue? Generate it instantly from our portal 24/7.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-orange bg-brand-orange/10 p-2 rounded-full">check_circle</span>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-1">Cheer-Specific Risk Management</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Exclusive safety training resources and waiver templates designed by industry experts.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 stunt-meter-gradient opacity-20 blur-3xl rounded-full"></div>
+<div class="relative rounded-card overflow-hidden border border-outline-variant bg-surface p-4">
+<div class="aspect-video w-full rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-8">
+<div>
+<p class="text-white font-bold text-headline-sm mb-2">Facility Safety First</p>
+<p class="text-brand-pink font-label-lg text-label-lg">Active Risk Mitigation</p>
+</div>
+</div>
+<img alt="Facility photography" class="w-full h-full object-cover" data-alt="A wide-angle, high-end professional photograph of a modern cheerleading gym at twilight. The space is filled with spring-loaded tumbling mats in deep blues and blacks, illuminated by sharp magenta and orange neon strip lighting. The atmosphere is energetic and sleek, emphasizing the high-tech athletic equipment and professional safety standards of the facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3x4UGAixrYtSOxXzUVxAxm4OM--0HNoJ819TQwb4gsNeeX1Q-vWQ_BC6WBwdrcXp5W-hnd7q5FnbQWZBKGL3DFEaBZ1bTTDOfEdVAyhZVuDaMVr0NX41QAzJCCuPXuHNDKSXB87G1LYOZ0uOkX-FtFTxfbXXQKh6Kq7q2gO-9OeM9s-dBCEp2DDGuczVW_enZ-zOP-WhJiLaHtIiBbxKSacvqnnkomgQRmQ-he5Xu-6tQMqRe5iUOLrtYFRUQiofvoqDT3MOvErrN"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Tiers -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">Transparent Facility Pricing</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Scalable coverage that grows with your program.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Starter -->
+<div class="glass-card p-8 rounded-card flex flex-col h-full border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-white mb-2">Starter</h3>
+<p class="text-on-surface-variant mb-6">Perfect for small squads and independent tumble clubs.</p>
+<div class="mb-8">
+<span class="text-headline-lg font-black text-white">$149</span>
+<span class="text-on-surface-variant">/mo starting at</span>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Up to 50 Athletes</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> $1M General Liability</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Basic Equipment Coverage</li>
+</ul>
+<button class="w-full py-4 rounded-full border border-brand-orange text-brand-orange font-bold hover:bg-brand-orange hover:text-white transition-all">Select Starter</button>
+</div>
+<!-- Elite -->
+<div class="glass-card p-8 rounded-card flex flex-col h-full border-2 border-brand-pink relative transform scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-pink text-white px-4 py-1 rounded-full font-bold text-xs uppercase tracking-widest">Most Popular</div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-2">Elite</h3>
+<p class="text-on-surface-variant mb-6">Designed for competitive programs with multiple levels.</p>
+<div class="mb-8">
+<span class="text-headline-lg font-black text-white">$299</span>
+<span class="text-on-surface-variant">/mo starting at</span>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Up to 250 Athletes</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> $2M General Liability</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Full Stunt Protection</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Travel Liability Included</li>
+</ul>
+<button class="w-full py-4 rounded-full bg-brand-orange text-white font-bold hover:bg-brand-pink transition-all shadow-lg shadow-brand-orange/20">Go Elite</button>
+</div>
+<!-- Pro -->
+<div class="glass-card p-8 rounded-card flex flex-col h-full border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-white mb-2">Pro</h3>
+<p class="text-on-surface-variant mb-6">Enterprise-level solutions for multi-location complexes.</p>
+<div class="mb-8">
+<span class="text-headline-lg font-black text-white">Custom</span>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Unlimited Athletes</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Multi-Gym Bundling</li>
+<li class="flex items-center gap-2 font-label-lg text-label-lg"><span class="material-symbols-outlined text-brand-yellow">check</span> Dedicated Claims Advisor</li>
+</ul>
+<button class="w-full py-4 rounded-full border border-white text-white font-bold hover:bg-white/10 transition-all">Contact Sales</button>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-white mb-12 text-center">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="faq-accordion glass-card rounded-card group cursor-pointer" open="">
+<summary class="flex justify-between items-center p-6 list-none font-headline-sm text-headline-sm text-white">
+                        Are full-height stunts covered by default?
+                        <span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant mt-2">
+                        Yes. Unlike generic sports policies, our Cheer Gym Insurance is purpose-built for the sport. We do not have "height restrictions" as long as industry-standard safety equipment and certified coaching staff are present.
+                    </div>
+</details>
+<details class="faq-accordion glass-card rounded-card group cursor-pointer">
+<summary class="flex justify-between items-center p-6 list-none font-headline-sm text-headline-sm text-white">
+                        What if we travel for out-of-state competitions?
+                        <span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant mt-2">
+                        Our liability coverage follows your team to any competition venue in the 50 US States. This includes "Hired &amp; Non-Owned Auto" which provides protection when your staff is driving to and from these events.
+                    </div>
+</details>
+<details class="faq-accordion glass-card rounded-card group cursor-pointer">
+<summary class="flex justify-between items-center p-6 list-none font-headline-sm text-headline-sm text-white">
+                        Does property insurance cover my custom mats?
+                        <span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant mt-2">
+                        Absolutely. We provide specific riders for specialized athletic equipment including spring floors, tumble tracks, and custom landing mats. Coverage includes replacement cost value rather than just depreciated cash value.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Lead Form Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="glass-card rounded-card overflow-hidden flex flex-col lg:flex-row shadow-2xl">
+<div class="lg:w-1/2 p-12 flex flex-col justify-center stunt-meter-gradient text-white">
+<h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg mb-6">Ready to Protect Your Squad?</h2>
+<p class="font-body-lg text-body-lg opacity-90 mb-8">Take the first step toward specialized protection. Our experts will review your facility details and provide a customized quote in under 24 hours.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-brand-yellow">electric_bolt</span>
+<span class="font-label-lg">Quotes ready in 24 hours</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-brand-yellow">verified</span>
+<span class="font-label-lg">A-Rated Licensed Carriers</span>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 p-12 bg-surface">
+<form class="space-y-6">
+<div>
+<label class="block font-label-lg text-label-lg text-white mb-2">Gym Name</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:border-brand-orange focus:ring-0 text-white placeholder-on-surface-variant/30 px-0 py-3 transition-colors" placeholder="e.g. Elite Cheer Athletics" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-white mb-2">Gym Location (City, State)</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:border-brand-orange focus:ring-0 text-white placeholder-on-surface-variant/30 px-0 py-3 transition-colors" placeholder="Dallas, TX" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-white mb-2">Total Athlete Count</label>
+<select class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:border-brand-orange focus:ring-0 text-white px-0 py-3 transition-colors">
+<option>1-50 Athletes</option>
+<option>51-150 Athletes</option>
+<option>151-300 Athletes</option>
+<option>300+ Athletes</option>
+</select>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-white mb-2">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:border-brand-orange focus:ring-0 text-white placeholder-on-surface-variant/30 px-0 py-3 transition-colors" placeholder="owner@gymname.com" type="email"/>
+</div>
+<button class="w-full py-4 rounded-full bg-brand-orange text-white font-bold text-label-lg hover:bg-brand-pink transition-all transform active:scale-95 shadow-xl" type="submit">
+                        Submit Quote Request
+                    </button>
+<p class="text-xs text-center text-on-surface-variant mt-4">By submitting, you agree to our privacy policy and terms of service.</p>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="mb-6">
+<img alt="Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQJZyFbRoasIsig4IDTpy9uuqBBIT1dZNbm3Hs3k9JhZoJCR_Sr4ljAo0aHNkbUMGPCrPAt06FXmu602Uq0IreIrdtnfBJheQFVhaKqBHcMjSaRR9DEa-b4HW4zo2GU34mto0lfEBhIX1Cv6zP_ks6hQQL4Q57RTiNQNbC1wLZbtwN_uKt6e54mfsDeKf4gSbVb5RoZVseOLYOkTbBjwU9MY04IqHR5-355OV7DuyxZbHSp7CDNZaxtLc7pAPbhuhKbxZVjzmDrgUS"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Elevating gym security with high-performance insurance tailored specifically for the cheer industry.</p>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-6 uppercase tracking-widest">Resources</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Coverage Details</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Claims Center</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Risk Management</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Waiver Builder</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-6 uppercase tracking-widest">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">State Licensing</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-white mb-6 uppercase tracking-widest">Connect</h4>
+<p class="text-on-surface-variant font-body-md text-body-md mb-4">Contact our expert agents today for specialized support.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-brand-orange hover:text-brand-pink cursor-pointer">face_nod</span>
+<span class="material-symbols-outlined text-brand-orange hover:text-brand-pink cursor-pointer">chat</span>
+<span class="material-symbols-outlined text-brand-orange hover:text-brand-pink cursor-pointer">mail</span>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant py-8 px-margin-mobile md:px-margin-desktop text-center">
+<p class="font-label-lg text-label-lg text-on-surface-variant">© 2024 Cheerleader Insurance. All Rights Reserved. Licensed in all 50 States.</p>
+</div>
+</footer>
+<script>
+        // Micro-interactions and hover effects
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mouseover', () => {
+                button.style.transform = 'translateY(-2px) scale(1.02)';
+            });
+            button.addEventListener('mouseleave', () => {
+                button.style.transform = 'translateY(0) scale(1)';
+            });
+            button.addEventListener('mousedown', () => {
+                button.style.transform = 'scale(0.95)';
+            });
+            button.addEventListener('mouseup', () => {
+                button.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>

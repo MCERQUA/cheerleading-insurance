@@ -1,0 +1,26 @@
+{
+  "projectId": "17411619042336374822",
+  "tier1": "stitch",
+  "pages": [
+    {
+      "slug": "cheer-gym-insurance",
+      "htmlPath": ".stitch-pages/cheer-gym-insurance.html",
+      "status": "complete"
+    },
+    {
+      "slug": "competition-event-insurance",
+      "htmlPath": ".stitch-pages/competition-event-insurance.html",
+      "status": "complete"
+    },
+    {
+      "slug": "home",
+      "htmlPath": ".stitch-pages/home.html",
+      "status": "complete"
+    },
+    {
+      "slug": "texas-cheerleading-insurance",
+      "htmlPath": ".stitch-pages/texas-cheerleading-insurance.html",
+      "status": "complete"
+    }
+  ]
+}

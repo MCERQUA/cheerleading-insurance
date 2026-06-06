@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Competition &amp; Event Insurance | StuntGuard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#f8ddd3",
+                        "on-primary-fixed": "#360f00",
+                        "on-error": "#690005",
+                        "primary-container": "#ff690b",
+                        "secondary-fixed": "#ffd9e3",
+                        "on-secondary-fixed": "#3e001f",
+                        "inverse-primary": "#a23f00",
+                        "error": "#ffb4ab",
+                        "on-tertiary-fixed": "#37003b",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-lowest": "#170b06",
+                        "on-tertiary-container": "#5a0060",
+                        "surface": "#1d100b",
+                        "secondary-fixed-dim": "#ffb0ca",
+                        "primary-fixed": "#ffdbcd",
+                        "outline-variant": "#5a4137",
+                        "inverse-on-surface": "#3d2d26",
+                        "surface-variant": "#41312a",
+                        "on-secondary-fixed-variant": "#8d004e",
+                        "on-secondary": "#640036",
+                        "tertiary-container": "#d871d9",
+                        "on-tertiary": "#5a0060",
+                        "on-primary": "#571e00",
+                        "surface-container-low": "#261812",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "primary": "#ffb595",
+                        "tertiary": "#ffa9fb",
+                        "secondary-container": "#ff479b",
+                        "primary-fixed-dim": "#ffb595",
+                        "on-surface-variant": "#e2bfb1",
+                        "on-secondary-container": "#58002e",
+                        "tertiary-fixed": "#ffd6f9",
+                        "surface-bright": "#46352e",
+                        "on-surface": "#f8ddd3",
+                        "on-primary-container": "#571e00",
+                        "secondary": "#ffb0ca",
+                        "on-tertiary-fixed-variant": "#79177f",
+                        "tertiary-fixed-dim": "#ffa9fb",
+                        "outline": "#a98a7d",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#f8ddd3",
+                        "background": "#1d100b",
+                        "surface-dim": "#1d100b",
+                        "surface-container-high": "#362720",
+                        "surface-tint": "#ffb595",
+                        "surface-container-highest": "#41312a",
+                        "surface-container": "#2b1c16"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-desktop": "80px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["72px", {"lineHeight": "76px", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "40px", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #f8ddd3;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .stunt-meter-gradient {
+            background: linear-gradient(90deg, #EE0F88 0%, #FF690B 100%);
+        }
+        .neo-brutalist-border {
+            border: 1px solid #333333;
+        }
+        .energy-line {
+            height: 4px;
+            background: linear-gradient(90deg, #96359A 0%, #EE0F88 100%);
+        }
+        .hero-overlay {
+            background: linear-gradient(to top, #000000 10%, rgba(0,0,0,0.4) 100%);
+        }
+        .active-nav-border {
+            border-bottom: 2px solid #ff690b;
+        }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant h-20 flex items-center">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm font-black text-primary">StuntGuard</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary-container transition-colors duration-200" href="#">Coverage</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container transition-colors duration-200" href="#">Resources</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container transition-colors duration-200" href="#">States</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-lg font-bold hover:bg-secondary-container transition-all active:scale-95">Get a Quote</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center pt-20">
+<div class="absolute inset-0 z-0">
+<img alt="Cheerleading competition action" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwG_yie8W6d9RBbM4HLiUxTM8Qjid5Su_FeO3bdCJP54dbE_gtcK4PmJPAHqT5VqQB2-bWI9fFxYp42Y4MqwSuy7Y7_SKltgaMJmJoYy4s73zoZArW6p2e-RFwlb9COABi1uVxsfDA-1r_RduQkVAYR0g0pGe_DgWzgFN8XkezSreYMwOZQmz5WaVQqx4h23h6QQf0r2kHUDnWJfEqT6E4n-1fVO9sUsE2RYu7a44dkjHuWELra-ney5hpUnIBFlZZ1FOn56Fmar9i"/>
+<div class="absolute inset-0 hero-overlay"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto text-left">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-tertiary-container text-on-tertiary-container rounded-full font-label-lg text-label-lg mb-6">COMPETITION READY</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-white mb-8">Competition &amp; Event Insurance — Protection for Every Performance.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">Comprehensive liability and accident coverage for cheerleading showcases, regional competitions, and national championships. Keep your focus on the mat while we protect the venue and the athletes.</p>
+<div class="flex flex-col md:flex-row gap-4">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 rounded-full font-headline-sm hover:bg-secondary-container transition-all flex items-center justify-center gap-2">
+                        Get a Quote
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border-2 border-white text-white px-10 py-4 rounded-full font-headline-sm hover:bg-white/10 transition-all">Download Brochure</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Events Covered (Bento Style) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-16 text-center">Elite Coverage for <span class="text-secondary-container">Elite Events</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-7 bg-[#1A1A1A] neo-brutalist-border p-10 rounded-xl group relative overflow-hidden">
+<div class="energy-line absolute top-0 left-0 w-full"></div>
+<div class="flex flex-col h-full justify-between">
+<div>
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-[#FFC90B]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">National Championships</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Multi-day, high-stakes events requiring robust liability limits and complex venue coverage across convention centers or stadiums.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 bg-[#1A1A1A] neo-brutalist-border p-10 rounded-xl group">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-[#FFC90B]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Regional Qualifiers</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Seamless coverage for single-day qualifier events held at schools or community centers.</p>
+</div>
+<div class="md:col-span-4 bg-[#1A1A1A] neo-brutalist-border p-10 rounded-xl group">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-[#FFC90B]" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Clinics &amp; Camps</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Instructional sessions, skill-building camps, and coaching certifications protected from start to finish.</p>
+</div>
+<div class="md:col-span-4 bg-[#1A1A1A] neo-brutalist-border p-10 rounded-xl group">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-[#FFC90B]" style="font-variation-settings: 'FILL' 1;">celebration</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Showcases</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">End-of-season community performances and family exhibitions with rapid quote turnarounds.</p>
+</div>
+<div class="md:col-span-4 bg-[#1A1A1A] neo-brutalist-border p-10 rounded-xl group">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined text-[#FFC90B]" style="font-variation-settings: 'FILL' 1;">stadium</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Multi-Day Festivals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Complex events featuring multiple stages, vendors, and high spectator counts.</p>
+</div>
+</div>
+</section>
+<!-- Coverage & Limits (High Contrast) -->
+<section class="py-24 bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-4">Maximum Protection</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">We understand the risks of stunting, tossing, and tumbling. Our limits are designed for elite athletics.</p>
+</div>
+<div class="flex items-center gap-4 bg-[#000000] p-4 rounded-xl neo-brutalist-border">
+<span class="font-label-lg text-label-lg">Safety Score Tier:</span>
+<div class="w-32 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="w-4/5 h-full stunt-meter-gradient"></div>
+</div>
+<span class="text-primary font-bold">PRO</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap- gutter">
+<div class="bg-black p-8 neo-brutalist-border rounded-lg hover:border-primary-container transition-colors group">
+<div class="text-headline-lg font-black text-white mb-2">$10M</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">General Liability</h4>
+<p class="font-body-md text-on-surface-variant">Combined single limit per event, including coverage for spectators and venue property.</p>
+</div>
+<div class="bg-black p-8 neo-brutalist-border rounded-lg hover:border-primary-container transition-colors group">
+<div class="text-headline-lg font-black text-white mb-2">$250k</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Participant Medical</h4>
+<p class="font-body-md text-on-surface-variant">Excess medical coverage for athletes injured during sanctioned performance windows.</p>
+</div>
+<div class="bg-black p-8 neo-brutalist-border rounded-lg hover:border-primary-container transition-colors group">
+<div class="text-headline-lg font-black text-white mb-2">$2M</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Professional Liability</h4>
+<p class="font-body-md text-on-surface-variant">Coverage for coaching errors and event management decisions during competition.</p>
+</div>
+<div class="bg-black p-8 neo-brutalist-border rounded-lg hover:border-primary-container transition-colors group">
+<div class="text-headline-lg font-black text-white mb-2">$1M</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Hired Auto</h4>
+<p class="font-body-md text-on-surface-variant">Protects staff and volunteers when operating vehicles for event logistics.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Claim Process -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-16 text-center">Fast-Track <span class="text-secondary-container">Claims</span></h2>
+<div class="relative flex flex-col md:flex-row justify-between items-start gap-12">
+<!-- Step 1 -->
+<div class="flex-1 text-center relative z-10">
+<div class="w-20 h-20 bg-primary-container text-on-primary-container flex items-center justify-center rounded-full mx-auto mb-6 shadow-lg shadow-primary-container/20">
+<span class="material-symbols-outlined text-[40px]">emergency</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">1. Report Incident</h3>
+<p class="font-body-md text-on-surface-variant">Submit initial details through our mobile-first claim portal within 24 hours of the event.</p>
+</div>
+<!-- Connector -->
+<div class="hidden md:block absolute top-10 left-[20%] right-[20%] h-[2px] bg-outline-variant z-0"></div>
+<!-- Step 2 -->
+<div class="flex-1 text-center relative z-10">
+<div class="w-20 h-20 bg-secondary-container text-on-secondary-container flex items-center justify-center rounded-full mx-auto mb-6 shadow-lg shadow-secondary-container/20">
+<span class="material-symbols-outlined text-[40px]">description</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">2. Documentation</h3>
+<p class="font-body-md text-on-surface-variant">Upload event logs, rosters, and witness statements directly to your case manager.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex-1 text-center relative z-10">
+<div class="w-20 h-20 bg-tertiary-container text-on-tertiary-container flex items-center justify-center rounded-full mx-auto mb-6 shadow-lg shadow-tertiary-container/20">
+<span class="material-symbols-outlined text-[40px]">task_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">3. Resolution</h3>
+<p class="font-body-md text-on-surface-variant">Quick review and payout coordination with providers to keep your season moving forward.</p>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Flexible Pricing for <span class="text-primary-container">Every Scale</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Our rates are dynamic, calculated based on your specific event metrics. No flat fees that overcharge smaller local meets.</p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md">Scale by athlete count (10 to 5,000+)</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md">Prorated for 1-day or multi-day schedules</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md">Optional spectator liability add-ons</span>
+</li>
+</ul>
+</div>
+<div class="bg-[#1A1A1A] p-10 rounded-2xl neo-brutalist-border">
+<h4 class="font-headline-sm text-headline-sm mb-8 text-center">Sample Rates</h4>
+<div class="space-y-4">
+<div class="flex justify-between p-4 bg-black rounded-lg border-l-4 border-secondary-container">
+<div>
+<div class="font-bold">Local Showcase</div>
+<div class="text-sm text-on-surface-variant">Up to 100 Athletes</div>
+</div>
+<div class="text-right">
+<div class="text-xl font-black">$149</div>
+<div class="text-sm text-on-surface-variant">Flat Rate</div>
+</div>
+</div>
+<div class="flex justify-between p-4 bg-black rounded-lg border-l-4 border-primary-container">
+<div>
+<div class="font-bold">Regional Qualifier</div>
+<div class="text-sm text-on-surface-variant 1,000 Athletes&lt;/div&gt; &lt;/div&gt; &lt;div class=" text-right"="">
+<div class="text-xl font-black">$850</div>
+<div class="text-sm text-on-surface-variant">Avg. Total</div>
+</div>
+</div>
+<div class="flex justify-between p-4 bg-black rounded-lg border-l-4 border-tertiary-container">
+<div>
+<div class="font-bold">National Final</div>
+<div class="text-sm text-on-surface-variant 5,000+ Athletes&lt;/div&gt; &lt;/div&gt; &lt;div class=" text-right"="">
+<div class="text-xl font-black">Custom</div>
+<div class="text-sm text-on-surface-variant">Get Quote</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-10 py-4 bg-primary-container text-on-primary-container rounded-full font-bold hover:bg-secondary-container transition-all">Open Price Estimator</button>
+</div>
+</div>
+</div>
+</div></div></section>
+<!-- FAQ Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-16">Event <span class="text-secondary-container">FAQ</span></h2>
+<div class="max-w-3xl space-y-4">
+<details class="bg-[#1A1A1A] p-6 rounded-lg neo-brutalist-border group cursor-pointer" open="">
+<summary class="flex justify-between items-center font-headline-sm text-white list-none">
+                    Is stunting and high tossing covered?
+                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 font-body-md text-on-surface-variant">
+                    Yes. Unlike generic event insurance, StuntGuard specifically covers cheer-related stunts, baskets, and pyramids provided they follow USASF or equivalent safety guidelines.
+                </div>
+</details>
+<details class="bg-[#1A1A1A] p-6 rounded-lg neo-brutalist-border group cursor-pointer">
+<summary class="flex justify-between items-center font-headline-sm text-white list-none">
+                    Do you cover multi-day events?
+                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 font-body-md text-on-surface-variant">
+                    Absolutely. We can cover events lasting anywhere from 1 hour to 14 consecutive days.
+                </div>
+</details>
+<details class="bg-[#1A1A1A] p-6 rounded-lg neo-brutalist-border group cursor-pointer">
+<summary class="flex justify-between items-center font-headline-sm text-white list-none">
+                    How quickly can I get a COI?
+                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 font-body-md text-on-surface-variant">
+                    Certificates of Insurance (COI) are generated instantly upon payment through our automated system. You can download and email them to venue managers immediately.
+                </div>
+</details>
+</div>
+</section>
+<!-- Bottom CTA -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="bg-primary-container rounded-[2rem] p-12 md:p-20 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container rounded-full blur-[100px] opacity-30"></div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-on-primary-fixed mb-8">Ready to Secure Your Event?</h2>
+<p class="font-body-lg text-on-primary-fixed mb-12 max-w-2xl mx-auto opacity-90">Join 500+ event organizers who trust StuntGuard to protect their athletes and reputation.</p>
+<button class="bg-white text-primary-container px-12 py-5 rounded-full font-headline-sm hover:scale-105 transition-all shadow-xl">Start Your Quote</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant py-16 w-full">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop w-full max-w-container-max mx-auto gap-8">
+<div class="flex flex-col gap-4">
+<div class="font-headline-md text-headline-md font-extrabold text-primary">StuntGuard</div>
+<p class="font-body-md text-on-surface-variant max-w-xs">Protective, Athletic, Electric. Specialized insurance for the competitive world.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-bold text-primary">Links</span>
+<a class="font-body-md text-on-surface-variant hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary-container transition-colors" href="#">Claims</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-bold text-primary">Support</span>
+<a class="font-body-md text-on-surface-variant hover:text-secondary-container transition-colors" href="#">FAQ</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary-container transition-colors" href="#">Underwriting</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary-container transition-colors" href="#">Contact</a>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop w-full max-w-container-max mx-auto mt-16 pt-8 border-t border-outline-variant text-center md:text-left">
+<p class="font-body-md text-on-surface-variant">© 2024 StuntGuard Insurance. All rights reserved. Protective, Athletic, Electric.</p>
+</div>
+</footer>
+<script>
+        // Micro-interactions for scrolling
+        document.querySelectorAll('details').forEach((el) => {
+            el.addEventListener('toggle', (e) => {
+                if (el.open) {
+                    document.querySelectorAll('details').forEach((other) => {
+                        if (other !== el) other.removeAttribute('open');
+                    });
+                }
+            });
+        });
+    </script>
+</body></html>
