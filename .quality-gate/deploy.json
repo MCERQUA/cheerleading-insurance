@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "hostPort": 3000,
+  "finalUrl": "https://dev-joshai.jam-bot.com",
+  "project": "cheerleading-insurance",
+  "deployedAt": "2026-06-06T21:45:00Z",
+  "note": "Active project file written - watcher will reconcile webdev container"
+}
