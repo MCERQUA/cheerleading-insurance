@@ -26,6 +26,12 @@ const navItems = [
 
 const blogCards = [
   {
+    title: "What to Know About Cheerleading Insurance",
+    description:
+      "A practical guide to cheerleading insurance coverage types, cost factors, USASF requirements, and how to choose the right policy for your gym, team, or event.",
+    href: "/blog/what-to-know-about-cheerleading-insurance",
+  },
+  {
     title: "How Much Does Cheer Gym Insurance Cost?",
     description:
       "A complete breakdown of cheerleading insurance costs by gym size, coverage type, and state. Learn what factors affect your premium and how to get the best rates.",
