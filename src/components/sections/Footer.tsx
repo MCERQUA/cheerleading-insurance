@@ -108,7 +108,7 @@ export function Footer(props: FooterProps) {
               </h4>
               <ul className="space-y-3">
                 {group.items.map((item) => (
-                  <li key={item.href}>
+                  <li key={item.href + "-" + item.label}>
                     <Link
                       href={item.href}
                       className="text-sm text-muted-foreground hover:text-foreground transition-colors"
