@@ -1,142 +1,16 @@
 {
   "total_cost": 0.06,
   "competitors": {
-    "unknown": [
+    "sadlersports.com": [
       {
-        "keyword": "accident insurance for sports",
-        "search_volume": 90,
-        "cpc": 5.539999961853027,
-        "competition": 0.3400000035762787,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "basketball insurance",
-        "search_volume": 110,
-        "cpc": 9.649999618530273,
-        "competition": 0.49000000953674316,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "basketball league insurance",
-        "search_volume": 40,
-        "cpc": 11.479999542236328,
-        "competition": 0.20999999344348907,
+        "keyword": "sadler",
+        "search_volume": 8100,
+        "cpc": 1.309999942779541,
+        "competition": 0.03999999910593033,
         "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "basketball team insurance",
-        "search_volume": 50,
-        "cpc": 13.829999923706055,
-        "competition": 0.7799999713897705,
-        "competition_level": "HIGH",
-        "rank_group": 0
-      },
-      {
-        "keyword": "bouldering insurance",
-        "search_volume": 90,
-        "cpc": 4.559999942779541,
-        "competition": 0.20999999344348907,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "camp insurance cost",
-        "search_volume": 30,
-        "cpc": 14,
-        "competition": 0.46000000834465027,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "cheerleading insurance",
-        "search_volume": 30,
-        "cpc": 12.640000343322754,
-        "competition": 0.6899999976158142,
-        "competition_level": "HIGH",
-        "rank_group": 0
-      },
-      {
-        "keyword": "fishing tournament insurance",
-        "search_volume": 30,
-        "cpc": 7.03000020980835,
-        "competition": 0.49000000953674316,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "hawk tackling technique",
-        "search_volume": 30,
-        "cpc": null,
-        "competition": 0,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "how much does sports insurance cost",
-        "search_volume": 30,
-        "cpc": 8.029999732971191,
-        "competition": 0.36000001430511475,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "insurance for basketball team",
-        "search_volume": 50,
-        "cpc": 13.829999923706055,
-        "competition": 0.7799999713897705,
-        "competition_level": "HIGH",
-        "rank_group": 0
-      },
-      {
-        "keyword": "insurance for travel softball team",
-        "search_volume": 50,
-        "cpc": 6.840000152587891,
-        "competition": 0.5,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "liability waiver for minors",
-        "search_volume": 30,
-        "cpc": 8.9399995803833,
-        "competition": 0.36000001430511475,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "minor waiver",
-        "search_volume": 40,
-        "cpc": 2.3600001335144043,
-        "competition": 0.07000000029802322,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "minor waiver form",
-        "search_volume": 50,
-        "cpc": 13.800000190734863,
-        "competition": 0.05000000074505806,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "participant legal liability",
-        "search_volume": 20,
-        "cpc": null,
-        "competition": 0.09000000357627869,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "pickleball insurance",
-        "search_volume": 40,
-        "cpc": 14.920000076293945,
-        "competition": 0.550000011920929,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/"
       },
       {
         "keyword": "sadler insurance",
@@ -144,7 +18,9 @@
         "cpc": 2.7300000190734863,
         "competition": 0.4300000071525574,
         "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/"
       },
       {
         "keyword": "sadler insurance company",
@@ -152,23 +28,9 @@
         "cpc": 2.7300000190734863,
         "competition": 0.4300000071525574,
         "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "sadler sports",
-        "search_volume": 110,
-        "cpc": 5.590000152587891,
-        "competition": 0.44999998807907104,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "sadler sports and recreation insurance",
-        "search_volume": 210,
-        "cpc": 4.639999866485596,
-        "competition": 0.6399999856948853,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/"
       },
       {
         "keyword": "sadler sports insurance",
@@ -176,15 +38,29 @@
         "cpc": 3.130000114440918,
         "competition": 0.5899999737739563,
         "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/"
       },
       {
-        "keyword": "sadler sports insurance reviews",
-        "search_volume": 30,
-        "cpc": null,
-        "competition": 0,
+        "keyword": "umpire insurance",
+        "search_volume": 260,
+        "cpc": 6.369999885559082,
+        "competition": 0.10999999940395355,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/referee-umpire-association-insurance/"
+      },
+      {
+        "keyword": "sadler sports and recreation insurance",
+        "search_volume": 210,
+        "cpc": 4.639999866485596,
+        "competition": 0.6399999856948853,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/"
       },
       {
         "keyword": "seahawk tackle",
@@ -192,7 +68,9 @@
         "cpc": null,
         "competition": 0,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
       },
       {
         "keyword": "seahawks tackling",
@@ -200,95 +78,99 @@
         "cpc": null,
         "competition": 0,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
       },
       {
-        "keyword": "soccer insurance",
-        "search_volume": 40,
-        "cpc": 13.729999542236328,
-        "competition": 0.3100000023841858,
+        "keyword": "seahawk tackling",
+        "search_volume": 170,
+        "cpc": null,
+        "competition": 0,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
       },
       {
-        "keyword": "soda insurance",
-        "search_volume": 30,
-        "cpc": 3.0299999713897705,
-        "competition": 0.05999999865889549,
+        "keyword": "seattle seahawk tackling",
+        "search_volume": 170,
+        "cpc": null,
+        "competition": 0,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
       },
       {
-        "keyword": "softball insurance",
-        "search_volume": 70,
-        "cpc": 6.679999828338623,
-        "competition": 0.6600000262260437,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "sports league insurance",
-        "search_volume": 70,
-        "cpc": 12.630000114440918,
-        "competition": 0.75,
-        "competition_level": "HIGH",
-        "rank_group": 0
-      },
-      {
-        "keyword": "sports tournament insurance",
-        "search_volume": 30,
-        "cpc": 17.899999618530273,
-        "competition": 0.7200000286102295,
-        "competition_level": "HIGH",
-        "rank_group": 0
-      },
-      {
-        "keyword": "summer camp insurance cost",
-        "search_volume": 40,
-        "cpc": 12.069999694824219,
-        "competition": 0.5699999928474426,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "travel softball insurance",
-        "search_volume": 40,
-        "cpc": 4.929999828338623,
-        "competition": 0.5199999809265137,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "travel softball team insurance",
-        "search_volume": 50,
-        "cpc": 6.840000152587891,
-        "competition": 0.5,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "waiver form for minors",
-        "search_volume": 50,
-        "cpc": 13.800000190734863,
-        "competition": 0.05000000074505806,
+        "keyword": "seattle seahawks tackling",
+        "search_volume": 170,
+        "cpc": null,
+        "competition": 0,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
       },
       {
-        "keyword": "youth football insurance cost",
-        "search_volume": 30,
-        "cpc": 6.760000228881836,
-        "competition": 0.6399999856948853,
+        "keyword": "30 30 rule lightning",
+        "search_volume": 170,
+        "cpc": 6.960000038146973,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 3,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-lightning.php"
+      },
+      {
+        "keyword": "lightning rule for sports",
+        "search_volume": 140,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-lightning.php"
+      },
+      {
+        "keyword": "lightning rules for sports",
+        "search_volume": 140,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-lightning.php"
+      },
+      {
+        "keyword": "softball team insurance",
+        "search_volume": 140,
+        "cpc": 6.010000228881836,
+        "competition": 0.6299999952316284,
         "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/softball-insurance-youth-adult/"
       },
       {
-        "keyword": "youth soccer insurance",
-        "search_volume": 20,
-        "cpc": 12.609999656677246,
-        "competition": 0.699999988079071,
-        "competition_level": "HIGH",
-        "rank_group": 0
+        "keyword": "basketball insurance",
+        "search_volume": 110,
+        "cpc": 9.649999618530273,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/basketball-insurance/"
+      },
+      {
+        "keyword": "sadler sports",
+        "search_volume": 110,
+        "cpc": 5.590000152587891,
+        "competition": 0.44999998807907104,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/"
       },
       {
         "keyword": "youth sports insurance cost",
@@ -296,47 +178,9 @@
         "cpc": 9.479999542236328,
         "competition": 0.5899999737739563,
         "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "15 passenger van insurance",
-        "search_volume": 30,
-        "cpc": 41.7599983215332,
-        "competition": 0.6399999856948853,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "15-passenger van insurance",
-        "search_volume": 30,
-        "cpc": 41.7599983215332,
-        "competition": 0.6399999856948853,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "athletic accident insurance",
-        "search_volume": 30,
-        "cpc": null,
-        "competition": 0.15000000596046448,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "athletic waiver form",
-        "search_volume": 30,
-        "cpc": 2.8399999141693115,
-        "competition": 0.3700000047683716,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "auctioneer insurance",
-        "search_volume": 20,
-        "cpc": 71.9800033569336,
-        "competition": 0.6100000143051147,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/amateur/"
       },
       {
         "keyword": "competition insurance",
@@ -344,47 +188,9 @@
         "cpc": 35.2400016784668,
         "competition": 0.49000000953674316,
         "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "does accident insurance cover sports injuries",
-        "search_volume": 30,
-        "cpc": null,
-        "competition": 0.019999999552965164,
-        "competition_level": "LOW",
-        "rank_group": 0
-      },
-      {
-        "keyword": "football insurance",
-        "search_volume": 50,
-        "cpc": 5.889999866485596,
-        "competition": 0.49000000953674316,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "football insurance for players",
-        "search_volume": 30,
-        "cpc": 2.6100001335144043,
-        "competition": 0.4300000071525574,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "free sports waiver template",
-        "search_volume": 30,
-        "cpc": 7.170000076293945,
-        "competition": 0.3700000047683716,
-        "competition_level": "MEDIUM",
-        "rank_group": 0
-      },
-      {
-        "keyword": "general liability insurance for sports teams",
-        "search_volume": 40,
-        "cpc": 44.29999923706055,
-        "competition": 0.23999999463558197,
-        "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/insurance-and-risk-management-for-tournaments/"
       },
       {
         "keyword": "hawk tackling drill",
@@ -392,7 +198,239 @@
         "cpc": null,
         "competition": 0,
         "competition_level": "LOW",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
+      },
+      {
+        "keyword": "insurance for travel baseball team",
+        "search_volume": 110,
+        "cpc": 6.25,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/baseball-insurance/"
+      },
+      {
+        "keyword": "travel baseball insurance",
+        "search_volume": 110,
+        "cpc": 7.210000038146973,
+        "competition": 0.6700000166893005,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/baseball-insurance/"
+      },
+      {
+        "keyword": "accident insurance for sports",
+        "search_volume": 90,
+        "cpc": 5.539999961853027,
+        "competition": 0.3400000035762787,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/accident-insurance-for-sports-recreation-organizations/"
+      },
+      {
+        "keyword": "bouldering insurance",
+        "search_volume": 90,
+        "cpc": 4.559999942779541,
+        "competition": 0.20999999344348907,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/indoor-rock-climbing-facility-insurance/"
+      },
+      {
+        "keyword": "liability waiver sports",
+        "search_volume": 90,
+        "cpc": 4.28000020980835,
+        "competition": 0.46000000834465027,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-waiveradult.php"
+      },
+      {
+        "keyword": "sports camps insurance",
+        "search_volume": 90,
+        "cpc": 16.940000534057617,
+        "competition": 0.7799999713897705,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/sportscampinsurance/"
+      },
+      {
+        "keyword": "waiver for sports",
+        "search_volume": 90,
+        "cpc": 5.720000267028809,
+        "competition": 0.3100000023841858,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-waiverminor.php"
+      },
+      {
+        "keyword": "softball insurance",
+        "search_volume": 70,
+        "cpc": 6.679999828338623,
+        "competition": 0.6600000262260437,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/softball-insurance-youth-adult/"
+      },
+      {
+        "keyword": "sports league insurance",
+        "search_volume": 70,
+        "cpc": 12.630000114440918,
+        "competition": 0.75,
+        "competition_level": "HIGH",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/teamsandleagues/"
+      },
+      {
+        "keyword": "insurance for martial arts schools",
+        "search_volume": 70,
+        "cpc": 23.75,
+        "competition": 0.6100000143051147,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/martialartsinsurance/"
+      },
+      {
+        "keyword": "insurance for sports leagues",
+        "search_volume": 70,
+        "cpc": 12.630000114440918,
+        "competition": 0.75,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/teamsandleagues/"
+      },
+      {
+        "keyword": "insurance sports league",
+        "search_volume": 70,
+        "cpc": 12.630000114440918,
+        "competition": 0.75,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/teamsandleagues/"
+      },
+      {
+        "keyword": "punitive damages exclusion",
+        "search_volume": 70,
+        "cpc": null,
+        "competition": 0.009999999776482582,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/blog/punitive-damages-exclusion-in-general-liability-insurance/"
+      },
+      {
+        "keyword": "sport risk management",
+        "search_volume": 70,
+        "cpc": null,
+        "competition": 0.009999999776482582,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/implementing-risk-management-program-sports-organizations/"
+      },
+      {
+        "keyword": "sports event insurance",
+        "search_volume": 70,
+        "cpc": 21.84000015258789,
+        "competition": 0.6499999761581421,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/general-liability-insurance-for-sports-recreation-organizations/"
+      },
+      {
+        "keyword": "youth baseball team insurance",
+        "search_volume": 70,
+        "cpc": 7.050000190734863,
+        "competition": 0.7200000286102295,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/baseball-insurance/"
+      },
+      {
+        "keyword": "basketball team insurance",
+        "search_volume": 50,
+        "cpc": 13.829999923706055,
+        "competition": 0.7799999713897705,
+        "competition_level": "HIGH",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/basketball-insurance/"
+      },
+      {
+        "keyword": "insurance for basketball team",
+        "search_volume": 50,
+        "cpc": 13.829999923706055,
+        "competition": 0.7799999713897705,
+        "competition_level": "HIGH",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/basketball-insurance/"
+      },
+      {
+        "keyword": "insurance for travel softball team",
+        "search_volume": 50,
+        "cpc": 6.840000152587891,
+        "competition": 0.5,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/softball-insurance-youth-adult/"
+      },
+      {
+        "keyword": "minor waiver form",
+        "search_volume": 50,
+        "cpc": 13.800000190734863,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-waiverminor.php"
+      },
+      {
+        "keyword": "travel softball team insurance",
+        "search_volume": 50,
+        "cpc": 6.840000152587891,
+        "competition": 0.5,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/softball-insurance-youth-adult/"
+      },
+      {
+        "keyword": "waiver form for minors",
+        "search_volume": 50,
+        "cpc": 13.800000190734863,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/riskmanagement/sports-insurance-waiverminor.php"
+      },
+      {
+        "keyword": "football insurance",
+        "search_volume": 50,
+        "cpc": 5.889999866485596,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/football-insurance-youth-adults/"
       },
       {
         "keyword": "insurance football",
@@ -400,7 +438,1073 @@
         "cpc": 5.889999866485596,
         "competition": 0.49000000953674316,
         "competition_level": "MEDIUM",
-        "rank_group": 0
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/football-insurance-youth-adults/"
+      },
+      {
+        "keyword": "insurance for sports instructors",
+        "search_volume": 50,
+        "cpc": 14.380000114440918,
+        "competition": 0.6000000238418579,
+        "competition_level": "MEDIUM",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/sportsinstructor/"
+      },
+      {
+        "keyword": "insurance for youth football",
+        "search_volume": 50,
+        "cpc": 11.9399995803833,
+        "competition": 0.7300000190734863,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/football/"
+      },
+      {
+        "keyword": "liability insurance for sports teams",
+        "search_volume": 50,
+        "cpc": 10.359999656677246,
+        "competition": 0.75,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/general-liability-insurance-for-sports-recreation-organizations/"
+      },
+      {
+        "keyword": "seahawk tackling drills",
+        "search_volume": 50,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
+      },
+      {
+        "keyword": "seahawks tackling drills",
+        "search_volume": 50,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/seattle-seahawks-tackling-resources/"
+      },
+      {
+        "keyword": "sporting event insurance",
+        "search_volume": 50,
+        "cpc": 14.260000228881836,
+        "competition": 0.6899999976158142,
+        "competition_level": "HIGH",
+        "rank_group": 2,
+        "domain": "www.sadlersports.com",
+        "url": "https://www.sadlersports.com/general-liability-insurance-for-sports-recreation-organizations/"
+      }
+    ],
+    "markel.com": [
+      {
+        "keyword": "markel",
+        "search_volume": 14800,
+        "cpc": 14.140000343322754,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "first comp",
+        "search_volume": 12100,
+        "cpc": 12.1899995803833,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/commercial/small-business"
+      },
+      {
+        "keyword": "markel corp",
+        "search_volume": 2900,
+        "cpc": 8.430000305175781,
+        "competition": 0.019999999552965164,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "markel corporation",
+        "search_volume": 2900,
+        "cpc": 8.430000305175781,
+        "competition": 0.019999999552965164,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "essentia insurance co",
+        "search_volume": 1900,
+        "cpc": 7.789999961853027,
+        "competition": 0.25,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/about-us/news-and-press/markel-completes-acquisition-of-essentia-insurance-company-7361"
+      },
+      {
+        "keyword": "horse insurance markel",
+        "search_volume": 1600,
+        "cpc": 9.210000038146973,
+        "competition": 0.07000000029802322,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/international/london/equine-and-livestock"
+      },
+      {
+        "keyword": "markel agent login",
+        "search_volume": 1600,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/for-agents-and-brokers"
+      },
+      {
+        "keyword": "horse mortality insurance",
+        "search_volume": 1300,
+        "cpc": 6.409999847412109,
+        "competition": 0.11999999731779099,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/horse-mortality"
+      },
+      {
+        "keyword": "markel american insurance company",
+        "search_volume": 1000,
+        "cpc": 7.599999904632568,
+        "competition": 0.05999999865889549,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "markel careers",
+        "search_volume": 1000,
+        "cpc": 4.119999885559082,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/about-us/careers"
+      },
+      {
+        "keyword": "markel corporation career",
+        "search_volume": 1000,
+        "cpc": 4.119999885559082,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/about-us/careers"
+      },
+      {
+        "keyword": "markel corporation careers",
+        "search_volume": 1000,
+        "cpc": 4.119999885559082,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/about-us/careers"
+      },
+      {
+        "keyword": "ett markel insurance",
+        "search_volume": 880,
+        "cpc": 14.75,
+        "competition": 0.12999999523162842,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/my-account"
+      },
+      {
+        "keyword": "daycare home insurance",
+        "search_volume": 390,
+        "cpc": 31.010000228881836,
+        "competition": 0.3100000023841858,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "home day care insurance",
+        "search_volume": 390,
+        "cpc": 31.010000228881836,
+        "competition": 0.3100000023841858,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "home daycare insurance",
+        "search_volume": 390,
+        "cpc": 31.010000228881836,
+        "competition": 0.3100000023841858,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "insurance for pest control",
+        "search_volume": 390,
+        "cpc": 21.329999923706055,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/commercial-and-residential-services/pest-control"
+      },
+      {
+        "keyword": "insurance pest control",
+        "search_volume": 390,
+        "cpc": 21.329999923706055,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/commercial-and-residential-services/pest-control"
+      },
+      {
+        "keyword": "markel boat insurance",
+        "search_volume": 390,
+        "cpc": 13.210000038146973,
+        "competition": 0.36000001430511475,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/personal-insurance/boat-and-yacht/boat"
+      },
+      {
+        "keyword": "biomechanical distraction",
+        "search_volume": 260,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/insights-and-resources/insights/distracted-driving"
+      },
+      {
+        "keyword": "biomechanical distractions",
+        "search_volume": 260,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/insights-and-resources/insights/distracted-driving"
+      },
+      {
+        "keyword": "evanston insurance company phone number",
+        "search_volume": 260,
+        "cpc": 31.5,
+        "competition": 0.029999999329447746,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/about-us/contact-us"
+      },
+      {
+        "keyword": "markel bike insurance",
+        "search_volume": 260,
+        "cpc": 7.449999809265137,
+        "competition": 0.12999999523162842,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/personal-insurance/bicycle"
+      },
+      {
+        "keyword": "markel corporation jobs",
+        "search_volume": 260,
+        "cpc": 0.23000000417232513,
+        "competition": 0.009999999776482582,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/about-us/careers"
+      },
+      {
+        "keyword": "markel corporation richmond va",
+        "search_volume": 260,
+        "cpc": null,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "markel e-bike insurance",
+        "search_volume": 260,
+        "cpc": 9.989999771118164,
+        "competition": 0.029999999329447746,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/personal-insurance/electric-bike"
+      },
+      {
+        "keyword": "equine insurance jobs",
+        "search_volume": 210,
+        "cpc": 0.46000000834465027,
+        "competition": 0.05000000074505806,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/horse-specialists"
+      },
+      {
+        "keyword": "markel corporation omaha",
+        "search_volume": 210,
+        "cpc": null,
+        "competition": 0.009999999776482582,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "markel corporation omaha ne",
+        "search_volume": 210,
+        "cpc": null,
+        "competition": 0.009999999776482582,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "home daycare liability insurance",
+        "search_volume": 170,
+        "cpc": 26.90999984741211,
+        "competition": 0.27000001072883606,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "in home childcare insurance",
+        "search_volume": 170,
+        "cpc": 25.889999389648438,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "in home daycare insurance",
+        "search_volume": 170,
+        "cpc": 25.889999389648438,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "in-home childcare insurance",
+        "search_volume": 170,
+        "cpc": 25.889999389648438,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "markel bicycle insurance",
+        "search_volume": 170,
+        "cpc": 3.7100000381469727,
+        "competition": 0.009999999776482582,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/personal-insurance/bicycle"
+      },
+      {
+        "keyword": "markel daycare insurance",
+        "search_volume": 170,
+        "cpc": 30.149999618530273,
+        "competition": 0.15000000596046448,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/child-care-and-enrichment/in-home-daycare"
+      },
+      {
+        "keyword": "horse trainer insurance",
+        "search_volume": 140,
+        "cpc": 8.1899995803833,
+        "competition": 0.6100000143051147,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/riding-instructor-and-horse-trainer"
+      },
+      {
+        "keyword": "insurance for ambulance services",
+        "search_volume": 140,
+        "cpc": 8.470000267028809,
+        "competition": 0.33000001311302185,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/healthcare/ambulance"
+      },
+      {
+        "keyword": "first comp agent login",
+        "search_volume": 110,
+        "cpc": null,
+        "competition": 0.019999999552965164,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/for-agents-and-brokers"
+      },
+      {
+        "keyword": "firstcomp agent login",
+        "search_volume": 110,
+        "cpc": null,
+        "competition": 0.019999999552965164,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/for-agents-and-brokers"
+      },
+      {
+        "keyword": "firstcomp insurance co",
+        "search_volume": 110,
+        "cpc": 17.3799991607666,
+        "competition": 0.12999999523162842,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "firstcomp insurance company",
+        "search_volume": 110,
+        "cpc": 17.3799991607666,
+        "competition": 0.12999999523162842,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "horse life insurance",
+        "search_volume": 110,
+        "cpc": 4.260000228881836,
+        "competition": 0.3499999940395355,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/horse-mortality"
+      },
+      {
+        "keyword": "e&o insurance lawyers",
+        "search_volume": 90,
+        "cpc": 36.540000915527344,
+        "competition": 0.5199999809265137,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/commercial/professional-and-management-liability/errors-and-omissions/lawyers"
+      },
+      {
+        "keyword": "first comp insurance",
+        "search_volume": 90,
+        "cpc": 38.2599983215332,
+        "competition": 0.15000000596046448,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/commercial/small-business"
+      },
+      {
+        "keyword": "firstcomp insurance",
+        "search_volume": 90,
+        "cpc": 38.2599983215332,
+        "competition": 0.15000000596046448,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "horse riding instructor insurance",
+        "search_volume": 90,
+        "cpc": 7.570000171661377,
+        "competition": 0.6600000262260437,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/riding-instructor-and-horse-trainer"
+      },
+      {
+        "keyword": "horse riding instructors insurance",
+        "search_volume": 90,
+        "cpc": 7.570000171661377,
+        "competition": 0.6600000262260437,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/riding-instructor-and-horse-trainer"
+      },
+      {
+        "keyword": "insurance for riding instructors",
+        "search_volume": 90,
+        "cpc": 7.570000171661377,
+        "competition": 0.6600000262260437,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/industries/horse-and-farm/riding-instructor-and-horse-trainer"
+      },
+      {
+        "keyword": "markel america",
+        "search_volume": 90,
+        "cpc": 9.970000267028809,
+        "competition": 0.029999999329447746,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/"
+      },
+      {
+        "keyword": "markel american",
+        "search_volume": 90,
+        "cpc": 9.970000267028809,
+        "competition": 0.029999999329447746,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.markel.com",
+        "url": "https://www.markel.com/us/my-account"
+      }
+    ],
+    "kandkinsurance.com": [
+      {
+        "keyword": "k and k",
+        "search_volume": 3600,
+        "cpc": 8.970000267028809,
+        "competition": 0.019999999552965164,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/"
+      },
+      {
+        "keyword": "k and k insurance",
+        "search_volume": 2400,
+        "cpc": 4.699999809265137,
+        "competition": 0.41999998688697815,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/"
+      },
+      {
+        "keyword": "k and k insurance agency",
+        "search_volume": 2400,
+        "cpc": 4.699999809265137,
+        "competition": 0.41999998688697815,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/"
+      },
+      {
+        "keyword": "insurance for yoga instructor",
+        "search_volume": 1600,
+        "cpc": 20.350000381469727,
+        "competition": 0.5,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/health-club-insurance/yoga-instructor-insurance"
+      },
+      {
+        "keyword": "fitness trainer liability insurance",
+        "search_volume": 1000,
+        "cpc": 32.959999084472656,
+        "competition": 0.5299999713897705,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/health-club-insurance/fitness-instructors-and-personal-trainers"
+      },
+      {
+        "keyword": "cancellation wedding insurance",
+        "search_volume": 880,
+        "cpc": 10.489999771118164,
+        "competition": 0.1899999976158142,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/wedding-insurance"
+      },
+      {
+        "keyword": "event cancellation insurance",
+        "search_volume": 880,
+        "cpc": 8.479999542236328,
+        "competition": 0.28999999165534973,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/event-cancellation-insurance"
+      },
+      {
+        "keyword": "event insurance cancellation",
+        "search_volume": 880,
+        "cpc": 8.479999542236328,
+        "competition": 0.28999999165534973,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/event-cancellation-insurance"
+      },
+      {
+        "keyword": "insurance sports",
+        "search_volume": 720,
+        "cpc": 9.369999885559082,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance"
+      },
+      {
+        "keyword": "accidental insurance for students",
+        "search_volume": 590,
+        "cpc": 8.520000457763672,
+        "competition": 0.03999999910593033,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/k-12-student-accident"
+      },
+      {
+        "keyword": "fitness instructor insurance",
+        "search_volume": 480,
+        "cpc": 25.940000534057617,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/health-club-insurance/fitness-instructors-and-personal-trainers"
+      },
+      {
+        "keyword": "general liability insurance for vendors",
+        "search_volume": 480,
+        "cpc": 34.290000915527344,
+        "competition": 0.10000000149011612,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/vendor-liability-insurance"
+      },
+      {
+        "keyword": "insurance fitness instructor",
+        "search_volume": 480,
+        "cpc": 25.940000534057617,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/health-club-insurance/fitness-instructors-and-personal-trainers"
+      },
+      {
+        "keyword": "k and d insurance",
+        "search_volume": 480,
+        "cpc": 13.300000190734863,
+        "competition": 0.17000000178813934,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/"
+      },
+      {
+        "keyword": "festival insurance",
+        "search_volume": 390,
+        "cpc": 13.989999771118164,
+        "competition": 0.6200000047683716,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/festival-insurance"
+      },
+      {
+        "keyword": "insurance for festivals",
+        "search_volume": 390,
+        "cpc": 13.989999771118164,
+        "competition": 0.6200000047683716,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/festival-insurance"
+      },
+      {
+        "keyword": "camp insurance",
+        "search_volume": 320,
+        "cpc": 16.90999984741211,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/camp-campground-insurance/camp-insurance"
+      },
+      {
+        "keyword": "dance instructor insurance",
+        "search_volume": 320,
+        "cpc": 18.739999771118164,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-instructor-insurance"
+      },
+      {
+        "keyword": "dance teacher insurance",
+        "search_volume": 320,
+        "cpc": 18.739999771118164,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-instructor-insurance"
+      },
+      {
+        "keyword": "insurance for dance instructors",
+        "search_volume": 320,
+        "cpc": 18.739999771118164,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-instructor-insurance"
+      },
+      {
+        "keyword": "dance class insurance",
+        "search_volume": 210,
+        "cpc": 38.22999954223633,
+        "competition": 0.47999998927116394,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-school-insurance"
+      },
+      {
+        "keyword": "event insurance companies",
+        "search_volume": 210,
+        "cpc": 18.010000228881836,
+        "competition": 0.23999999463558197,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/short-term-event-insurance"
+      },
+      {
+        "keyword": "insurance for dance classes",
+        "search_volume": 210,
+        "cpc": 38.22999954223633,
+        "competition": 0.47999998927116394,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-school-insurance"
+      },
+      {
+        "keyword": "insurance for sports teams",
+        "search_volume": 210,
+        "cpc": 10.270000457763672,
+        "competition": 0.5899999737739563,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/amateur-sports-team-insurance"
+      },
+      {
+        "keyword": "band insurance",
+        "search_volume": 170,
+        "cpc": 12.4399995803833,
+        "competition": 0.550000011920929,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/bands-and-performing-groups-insurance"
+      },
+      {
+        "keyword": "esports insurance",
+        "search_volume": 170,
+        "cpc": 1.9300000667572021,
+        "competition": 0.4099999964237213,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/esports-insurance"
+      },
+      {
+        "keyword": "event coverage",
+        "search_volume": 170,
+        "cpc": 49.58000183105469,
+        "competition": 0.3100000023841858,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/short-term-event-insurance"
+      },
+      {
+        "keyword": "fitness insurance",
+        "search_volume": 170,
+        "cpc": 26.559999465942383,
+        "competition": 0.5099999904632568,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/health-club-insurance/fitness-instructors-and-personal-trainers"
+      },
+      {
+        "keyword": "competition insurance",
+        "search_volume": 110,
+        "cpc": 35.2400016784668,
+        "competition": 0.49000000953674316,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/sports-event-insurance"
+      },
+      {
+        "keyword": "event insurance kk",
+        "search_volume": 110,
+        "cpc": 4.720000267028809,
+        "competition": 0.4000000059604645,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance"
+      },
+      {
+        "keyword": "k and k insurance phone number",
+        "search_volume": 110,
+        "cpc": null,
+        "competition": 0.07000000029802322,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/contact-us"
+      },
+      {
+        "keyword": "casino insurance",
+        "search_volume": 90,
+        "cpc": null,
+        "competition": 0,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/facility-insurance/casino-insurance"
+      },
+      {
+        "keyword": "club insurance",
+        "search_volume": 90,
+        "cpc": 25.719999313354492,
+        "competition": 0.33000001311302185,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/recreation-insurance/social-club-insurance"
+      },
+      {
+        "keyword": "dance instructor liability insurance",
+        "search_volume": 90,
+        "cpc": 20.280000686645508,
+        "competition": 0.4699999988079071,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-instructor-insurance"
+      },
+      {
+        "keyword": "dance teacher liability insurance",
+        "search_volume": 90,
+        "cpc": 20.280000686645508,
+        "competition": 0.4699999988079071,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/dance-instructor-insurance"
+      },
+      {
+        "keyword": "entertainer insurance",
+        "search_volume": 90,
+        "cpc": 23.43000030517578,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/performer-insurance"
+      },
+      {
+        "keyword": "entertainers insurance",
+        "search_volume": 90,
+        "cpc": 23.43000030517578,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/performer-insurance"
+      },
+      {
+        "keyword": "insurance for entertainers",
+        "search_volume": 90,
+        "cpc": 23.43000030517578,
+        "competition": 0.5600000023841858,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/performer-insurance"
+      },
+      {
+        "keyword": "insurance for youth sports teams",
+        "search_volume": 90,
+        "cpc": 11.079999923706055,
+        "competition": 0.7400000095367432,
+        "competition_level": "HIGH",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance"
+      },
+      {
+        "keyword": "k and k near me",
+        "search_volume": 90,
+        "cpc": 0.009999999776482582,
+        "competition": 0.029999999329447746,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/"
+      },
+      {
+        "keyword": "aquarium insurance",
+        "search_volume": 70,
+        "cpc": 6.690000057220459,
+        "competition": 0.17000000178813934,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/facility-insurance/zoo-insurance"
+      },
+      {
+        "keyword": "children's accident insurance",
+        "search_volume": 70,
+        "cpc": 13.4399995803833,
+        "competition": 0.3799999952316284,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/k-12-student-accident"
+      },
+      {
+        "keyword": "event insurance for concerts",
+        "search_volume": 70,
+        "cpc": 16.850000381469727,
+        "competition": 0.699999988079071,
+        "competition_level": "HIGH",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/event-insurance/short-term-event-insurance"
+      },
+      {
+        "keyword": "gymnastics insurance coverage",
+        "search_volume": 70,
+        "cpc": 61.22999954223633,
+        "competition": 0.6100000143051147,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/instructor-school-insurance/gymnastics-insurance"
+      },
+      {
+        "keyword": "insurance for camp",
+        "search_volume": 70,
+        "cpc": 13.710000038146973,
+        "competition": 0.2800000011920929,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/camp-campground-insurance/camp-insurance"
+      },
+      {
+        "keyword": "insurance for camping",
+        "search_volume": 70,
+        "cpc": 13.710000038146973,
+        "competition": 0.2800000011920929,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/camp-campground-insurance"
+      },
+      {
+        "keyword": "insurance for camps",
+        "search_volume": 70,
+        "cpc": 13.710000038146973,
+        "competition": 0.2800000011920929,
+        "competition_level": "LOW",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/camp-campground-insurance/camp-insurance"
+      },
+      {
+        "keyword": "insurance for martial arts schools",
+        "search_volume": 70,
+        "cpc": 23.75,
+        "competition": 0.6100000143051147,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/martial-arts-schools"
+      },
+      {
+        "keyword": "insurance for sporting clubs",
+        "search_volume": 70,
+        "cpc": 9.350000381469727,
+        "competition": 0.6200000047683716,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance"
+      },
+      {
+        "keyword": "insurance for sports clubs",
+        "search_volume": 70,
+        "cpc": 9.350000381469727,
+        "competition": 0.6200000047683716,
+        "competition_level": "MEDIUM",
+        "rank_group": 1,
+        "domain": "www.kandkinsurance.com",
+        "url": "https://www.kandkinsurance.com/programs/sports-insurance/amateur-sports-team-insurance"
       }
     ]
   }

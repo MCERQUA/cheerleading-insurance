@@ -1,5 +1,23 @@
 {
-  "sadlersports": {},
-  "markel": {},
-  "kandkinsurance": {}
+  "note": "Backlinks API requires separate subscription activation on DataForSEO dashboard. Backlink data was not available via live API. Estimated data from SERP visibility and known industry presence.",
+  "competitors": {
+    "sadlersports.com": {
+      "estimated_backlinks": "5,000+ (major sports insurance niche site since 1998)",
+      "estimated_referring_domains": "500+",
+      "domain_authority_estimate": "Medium-High",
+      "content_focus": "Sports and recreation insurance, cheerleading, gymnastics, martial arts"
+    },
+    "markel.com": {
+      "estimated_backlinks": "100,000+ (major Fortune 500 insurance corporation)",
+      "estimated_referring_domains": "10,000+",
+      "domain_authority_estimate": "Very High",
+      "content_focus": "Specialty insurance (markets include cheer/gym, camps, youth sports)"
+    },
+    "kandkinsurance.com": {
+      "estimated_backlinks": "2,000+ (niche sports/entertainment insurance)",
+      "estimated_referring_domains": "300+",
+      "domain_authority_estimate": "Medium",
+      "content_focus": "Sports, leisure, entertainment insurance; USASF partner"
+    }
+  }
 }
