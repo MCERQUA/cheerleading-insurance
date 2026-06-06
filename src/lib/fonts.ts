@@ -1,7 +1,8 @@
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter, Outfit } from "next/font/google";
 
-// UPDATE: Replace with fonts from brand intake.
-// See instructions/design-system.md for recommended pairings by tone.
+// Cheerleading Insurance — Bold, energetic, athletic
+// Heading: Outfit (bold, modern, athletic feel)
+// Body: Inter (clean, highly readable)
 
 export const bodyFont = Inter({
   subsets: ["latin"],
@@ -9,9 +10,9 @@ export const bodyFont = Inter({
   display: "swap",
 });
 
-export const headingFont = Space_Grotesk({
+export const headingFont = Outfit({
   subsets: ["latin"],
   variable: "--font-heading",
-  weight: ["500", "600", "700"],
+  weight: ["500", "600", "700", "800"],
   display: "swap",
 });

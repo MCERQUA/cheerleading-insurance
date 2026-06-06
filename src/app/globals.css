@@ -5,66 +5,65 @@
 @tailwind utilities;
 
 /* ===== DESIGN TOKENS ===== */
-/* Replace these values with client brand colors */
+/* Brand: Cheerleading Insurance — magenta/orange on dark warm palette */
+/* Source: .brand/colors.json (logo extraction) + Stitch HTML palette (TIER 1.A) */
 
 @layer base {
 :root {
-  --background: oklch(1 0 0);          /* #0a0a0f */
-  --foreground: oklch(0.145 0 0);          /* #e2e8f0 */
+  /* Core brand — from .brand/colors.json */
+  --primary: oklch(0.509 0.232 0.5);            /* #EB027B — vivid magenta/pink */
+  --primary-foreground: oklch(0.985 0 0);         /* white text on primary */
 
-  --card: oklch(1 0 0);                 /* #0d1117 */
-  --card-foreground: oklch(0.145 0 0);     /* #e2e8f0 */
+  --accent: oklch(0.602 0.185 51.7);              /* #F76104 — vivid orange */
+  --accent-foreground: oklch(0.985 0 0);           /* white text on accent */
 
-  --primary: oklch(0.205 0 0);             /* #3b82f6 — replace with brand */
-  --primary-foreground: oklch(0.985 0 0);    /* #ffffff */
+  /* Dark warm background from Stitch palette */
+  --background: oklch(0.059 0.046 40.1);           /* #1D100B — deep warm black */
+  --foreground: oklch(0.9 0 0);                    /* warm white text */
 
-  --secondary: oklch(0.97 0 0);           /* #1e293b */
-  --secondary-foreground: oklch(0.205 0 0);
+  /* Surfaces — from Stitch colorsUsed */
+  --card: oklch(0.120 0.064 47.9);                 /* #2B1C16 — dark brown card bg */
+  --card-foreground: oklch(0.9 0 0);
 
-  --accent: oklch(0.97 0 0);              /* #06b6d4 — replace with brand */
-  --accent-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.100 0.160 39.8);                /* #360F00 — deep maroon */
+  --muted-foreground: oklch(0.65 0 0);             /* medium gray text */
 
-  --muted: oklch(0.97 0 0);               /* #1e293b */
-  --muted-foreground: oklch(0.556 0 0);    /* #94a3b8 */
+  --secondary: oklch(0.483 0.047 238);             /* #64748B — slate neutral */
+  --secondary-foreground: oklch(0.985 0 0);
 
-  --destructive: oklch(0.577 0.245 27.325);           /* #ef4444 */
-  --destructive-foreground: 0 0% 100%;
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
 
-  --border: oklch(0.922 0 0);              /* #1e293b */
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);                /* same as primary */
+  --border: oklch(0.25 0.05 40);                   /* warm dark border */
+  --input: oklch(0.18 0.05 40);                    /* warm dark input bg */
+  --ring: oklch(0.509 0.232 0.5);                  /* matches primary */
 
-  --radius: 0.625rem;
+  --radius: 0.75rem;
 
-  --popover: oklch(1 0 0);
+  --popover: oklch(0.100 0.064 47.9);
+  --popover-foreground: oklch(0.9 0 0);
 
-  --popover-foreground: oklch(0.145 0 0);
+  --chart-1: oklch(0.509 0.232 0.5);
+  --chart-2: oklch(0.602 0.185 51.7);
+  --chart-3: oklch(0.899 0.155 329.7);
+  --chart-4: oklch(0.628 0.187 52.4);
+  --chart-5: oklch(0.483 0.047 238);
 
-  --chart-1: oklch(0.87 0 0);
+  /* Stitch-specific custom properties */
+  --stitch-pink: oklch(0.509 0.232 0.5);           /* #EB027B */
+  --stitch-orange: oklch(0.628 0.187 52.4);        /* #FF690B */
+  --stitch-magenta-light: oklch(0.899 0.155 329.7); /* #FFD6F9 */
+  --stitch-deep-maroon: oklch(0.100 0.160 39.8);    /* #360F00 */
+  --stitch-warm-brown: oklch(0.120 0.064 47.9);     /* #2B1C16 */
 
-  --chart-2: oklch(0.556 0 0);
-
-  --chart-3: oklch(0.439 0 0);
-
-  --chart-4: oklch(0.371 0 0);
-
-  --chart-5: oklch(0.269 0 0);
-
-  --sidebar: oklch(0.985 0 0);
-
-  --sidebar-foreground: oklch(0.145 0 0);
-
-  --sidebar-primary: oklch(0.205 0 0);
-
+  --sidebar: oklch(0.100 0.064 47.9);
+  --sidebar-foreground: oklch(0.9 0 0);
+  --sidebar-primary: oklch(0.509 0.232 0.5);
   --sidebar-primary-foreground: oklch(0.985 0 0);
-
-  --sidebar-accent: oklch(0.97 0 0);
-
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-
-  --sidebar-border: oklch(0.922 0 0);
-
-  --sidebar-ring: oklch(0.708 0 0);
+  --sidebar-accent: oklch(0.602 0.185 51.7);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.25 0.05 40);
+  --sidebar-ring: oklch(0.509 0.232 0.5);
 }
 
 * {
@@ -79,45 +78,9 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading), system-ui, sans-serif;
 }
-  .theme {
---font-heading: var(--font-sans);
---font-sans: var(--font-sans);
-}
-  .dark {
---background: oklch(0.145 0 0);
---foreground: oklch(0.985 0 0);
---card: oklch(0.205 0 0);
---card-foreground: oklch(0.985 0 0);
---popover: oklch(0.205 0 0);
---popover-foreground: oklch(0.985 0 0);
---primary: oklch(0.922 0 0);
---primary-foreground: oklch(0.205 0 0);
---secondary: oklch(0.269 0 0);
---secondary-foreground: oklch(0.985 0 0);
---muted: oklch(0.269 0 0);
---muted-foreground: oklch(0.708 0 0);
---accent: oklch(0.269 0 0);
---accent-foreground: oklch(0.985 0 0);
---destructive: oklch(0.704 0.191 22.216);
---border: oklch(1 0 0 / 10%);
---input: oklch(1 0 0 / 15%);
---ring: oklch(0.556 0 0);
---chart-1: oklch(0.87 0 0);
---chart-2: oklch(0.556 0 0);
---chart-3: oklch(0.439 0 0);
---chart-4: oklch(0.371 0 0);
---chart-5: oklch(0.269 0 0);
---sidebar: oklch(0.205 0 0);
---sidebar-foreground: oklch(0.985 0 0);
---sidebar-primary: oklch(0.488 0.243 264.376);
---sidebar-primary-foreground: oklch(0.985 0 0);
---sidebar-accent: oklch(0.269 0 0);
---sidebar-accent-foreground: oklch(0.985 0 0);
---sidebar-border: oklch(1 0 0 / 10%);
---sidebar-ring: oklch(0.556 0 0);
-}
-  html {
-    @apply font-sans;
+
+html {
+  @apply font-sans;
 }
 } /* close @layer base */
 
@@ -133,6 +96,12 @@ h1, h2, h3, h4, h5, h6 {
   50% { background-position: 100% 50%; }
 }
 
+@keyframes gradient-magenta-orange {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
 /* ===== REDUCED MOTION ===== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -146,22 +115,22 @@ h1, h2, h3, h4, h5, h6 {
 /* ===== SELECTION ===== */
 
 ::selection {
-  background: hsl(var(--primary) / 0.3);
-  color: hsl(var(--foreground));
+  background: oklch(0.509 0.232 0.5 / 0.3);
+  color: oklch(0.9 0 0);
 }
 
-/* ===== SCROLLBAR (optional, dark mode) ===== */
+/* ===== SCROLLBAR ===== */
 
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: hsl(var(--background));
+  background: oklch(0.059 0.046 40.1);
 }
 ::-webkit-scrollbar-thumb {
-  background: hsl(var(--muted));
+  background: oklch(0.25 0.05 40);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(var(--muted-foreground));
+  background: oklch(0.509 0.232 0.5);
 }
