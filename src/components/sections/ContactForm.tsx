@@ -22,10 +22,10 @@ interface ContactFormProps {
 }
 
 const DEFAULT_FIELDS: ContactField[] = [
-  { name: "name", label: "Name", type: "text", required: true, placeholder: "Your name" },
-  { name: "email", label: "Email", type: "email", required: true, placeholder: "you@example.com" },
-  { name: "phone", label: "Phone (optional)", type: "tel", required: false, placeholder: "(555) 000-0000" },
-  { name: "message", label: "Message", type: "textarea", required: true, placeholder: "Tell us about your project..." },
+  { name: "name", label: "Name", type: "text", required: true, placeholder: "Your full name" },
+  { name: "email", label: "Email", type: "email", required: true, placeholder: "your@email.com" },
+  { name: "phone", label: "Phone (optional)", type: "tel", required: false, placeholder: "(844) 967-5247" },
+  { name: "message", label: "Message", type: "textarea", required: true, placeholder: "Tell us about your cheer program..." },
 ];
 
 const DEFAULTS = {
