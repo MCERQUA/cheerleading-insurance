@@ -1,0 +1,11 @@
+{
+  "name": "Cheerleading Insurance",
+  "short_name": "CheerInsurance",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ],
+  "theme_color": "#EB027B",
+  "background_color": "#1D100B",
+  "display": "standalone"
+}
