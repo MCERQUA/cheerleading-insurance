@@ -349,10 +349,32 @@ const footerLinks = [
 /*  Page                                                               */
 /* ------------------------------------------------------------------ */
 
+function ServicesFAQJsonLd() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
+  );
+}
+
 export default function ServicesPage() {
   return (
     <>
       <ServicesJsonLd />
+      <ServicesFAQJsonLd />
 
       {/* Section 1: Hero */}
       <Navbar

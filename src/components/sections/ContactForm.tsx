@@ -59,17 +59,28 @@ export function ContactForm(props: ContactFormProps) {
     const formData = new FormData(e.currentTarget);
 
     try {
-      const res = await fetch("/api/contact", {
+      // Submit to Netlify form handler
+      const netlifyRes = await fetch("/", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.fromEntries(formData)),
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(formData as unknown as Record<string, string>).toString(),
       });
 
-      if (!res.ok) {
+      if (netlifyRes.ok) {
+        // Also forward to webhook for CRM
+        fetch(
+          "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=cheerleading-insurance",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(Object.fromEntries(formData)),
+          }
+        ).catch(() => {/* fire and forget */});
+
+        setIsSubmitted(true);
+      } else {
         throw new Error("Failed to send message. Please try again.");
       }
-
-      setIsSubmitted(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
     } finally {
@@ -145,7 +156,21 @@ export function ContactForm(props: ContactFormProps) {
 
           {/* Form Column */}
           <FadeIn direction="right" delay={0.15}>
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form
+              onSubmit={handleSubmit}
+              className="space-y-6"
+              name="contact"
+              data-netlify="true"
+              data-netlify-honeypot="bot-field"
+            >
+              <input type="hidden" name="form-name" value="contact" />
+              {/* Honeypot field — hidden from real users */}
+              <div style={{ display: "none" }} aria-hidden="true">
+                <label>
+                  Don&apos;t fill this out if you&apos;re human:
+                  <input name="bot-field" tabIndex={-1} autoComplete="off" />
+                </label>
+              </div>
               {renderFields(fields)}
 
               {error && (

@@ -49,11 +49,19 @@ function LocalBusinessJsonLd() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "InsuranceAgency",
+    "@id": "https://cheerinsurance.com/#organization",
     name: "Cheerleading Insurance",
     alternateName: "Contractors Choice Agency",
     url: "https://cheerinsurance.com",
     telephone: "844-967-5247",
     email: "josh@contractorschoiceagency.com",
+    foundingDate: "2005",
+    founder: {
+      "@type": "Person",
+      name: "Josh Cotner",
+      jobTitle: "Insurance Agent & Agency Owner",
+      sameAs: ["https://linkedin.com/in/joshcotner"],
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: "12220 E Riggs Rd",
@@ -87,7 +95,8 @@ function LocalBusinessJsonLd() {
       name: "United States",
     },
     priceRange: "$$",
-    image: "/og/default.png",
+    image: "https://cheerinsurance.com/og/default.png",
+    logo: "https://cheerinsurance.com/logo.png",
   };
 
   return (
