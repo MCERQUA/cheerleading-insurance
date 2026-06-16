@@ -8,6 +8,14 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/dashboard", "/api"],
       },
+      {
+        userAgent: "ClaudeBot",
+        disallow: "/",
+      },
+      {
+        userAgent: "Google-Extended",
+        disallow: "/",
+      },
     ],
     sitemap: "https://cheerinsurance.com/sitemap.xml",
   };

@@ -58,7 +58,7 @@ function AboutPageJsonLd() {
       alternateName: "Contractors Choice Agency",
       url: "https://cheerinsurance.com",
       logo: "https://cheerinsurance.com/logo.png",
-      telephone: "844-967-5247",
+      telephone: "+18449675247",
       email: "josh@contractorschoiceagency.com",
       foundingDate: "2005",
       founder: {
@@ -67,9 +67,14 @@ function AboutPageJsonLd() {
         jobTitle: "Insurance Agent & Agency Owner",
         sameAs: ["https://linkedin.com/in/joshcotner"],
       },
+      employee: {
+        "@type": "Person",
+        name: "Josh Cotner",
+        jobTitle: "Insurance Agent & Agency Owner",
+      },
       address: {
         "@type": "PostalAddress",
-        streetAddress: "12220 E Riggs Rd",
+        streetAddress: "12220 E Riggs Road, Suite #105",
         addressLocality: "Chandler",
         addressRegion: "AZ",
         postalCode: "85249",

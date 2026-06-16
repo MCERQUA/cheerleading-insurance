@@ -176,11 +176,11 @@ const jsonLd = {
     name: "Cheerleading Insurance",
     alternateName: "Contractors Choice Agency",
     url: "https://cheerinsurance.com",
-    telephone: "844-967-5247",
+    telephone: "+18449675247",
     email: "josh@contractorschoiceagency.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "12220 E Riggs Rd",
+      streetAddress: "12220 E Riggs Road, Suite #105",
       addressLocality: "Chandler",
       addressRegion: "AZ",
       postalCode: "85249",
